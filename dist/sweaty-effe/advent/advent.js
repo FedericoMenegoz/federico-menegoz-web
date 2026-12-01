@@ -33,7 +33,8 @@
         if (day.date === today) { door.dataset.today = "true"; door.setAttribute("aria-current", "date"); }
         if (available) door.href = day.url;
         const status = available ? "play" : locked ? "—" : "soon";
-        door.setAttribute("aria-label", `Day ${day.number}, ${day.label}${day.date === today ? ", today" : ""}: ${available ? day.title + ", play set on SoundCloud" : locked ? "locked" : "awaiting upload"}`);
+        const trackName = `F - #${day.number}`;
+        door.setAttribute("aria-label", `${trackName}, ${day.label}${day.date === today ? ", today" : ""}: ${available ? "play set on SoundCloud" : locked ? "locked" : "awaiting upload"}`);
         const top = document.createElement("div");
         top.className = "door-top";
         const date = document.createElement("time");
@@ -42,7 +43,14 @@
         top.append(date);
         const number = document.createElement("span");
         number.className = "door-number";
-        number.textContent = String(day.number).padStart(2, "0");
+        const emoji = document.createElement("span");
+        emoji.className = "door-emoji";
+        emoji.setAttribute("aria-hidden", "true");
+        emoji.textContent = available ? "💦" : "❄️";
+        const track = document.createElement("span");
+        track.className = "door-track";
+        track.textContent = trackName;
+        number.append(emoji, document.createTextNode(" "), track);
         const bottom = document.createElement("div");
         bottom.className = "door-bottom";
         const label = document.createElement("span");
