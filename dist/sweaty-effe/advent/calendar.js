@@ -1,0 +1,48 @@
+(() => {
+  "use strict";
+
+  function soundcloudURL(value) {
+    try {
+      const url = new URL(value);
+      return url.protocol === "https:" && !url.username && !url.password &&
+        ["soundcloud.com", "www.soundcloud.com", "on.soundcloud.com"].includes(url.hostname)
+        ? url.href : null;
+    } catch { return null; }
+  }
+
+  function dateInZone(now, timeZone) {
+    const parts = new Intl.DateTimeFormat("en-US", {
+      timeZone, year: "numeric", month: "2-digit", day: "2-digit"
+    }).formatToParts(now);
+    const value = type => parts.find(part => part.type === type).value;
+    return `${value("year")}-${value("month")}-${value("day")}`;
+  }
+
+  function getDays(config) {
+    const result = [];
+    const date = new Date(`${config.startDate}T00:00:00Z`);
+    const end = new Date(`${config.endDate}T00:00:00Z`);
+    if (!Number.isFinite(date.getTime()) || !Number.isFinite(end.getTime()) ||
+      end < date || (end - date) / 86400000 > 365) throw new Error("Invalid calendar dates");
+    while (date <= end) {
+      const key = date.toISOString().slice(0, 10);
+      const set = config.sets[key];
+      result.push({
+        date: key, number: result.length + 1,
+        label: date.toLocaleDateString("en-GB", { day: "2-digit", month: "short", timeZone: "UTC" }),
+        url: soundcloudURL(set?.url), title: set?.title?.trim() || `Transmission ${String(result.length + 1).padStart(2, "0")}`
+      });
+      date.setUTCDate(date.getUTCDate() + 1);
+    }
+    return result;
+  }
+
+  function getState(config, now = new Date()) {
+    const today = dateInZone(now, config.timeZone);
+    const days = getDays(config);
+    const released = days.filter(day => day.date <= today && day.url);
+    return { today, days, released, latest: released.at(-1) || null };
+  }
+
+  window.AdventCalendar = { soundcloudURL, dateInZone, getDays, getState };
+})();

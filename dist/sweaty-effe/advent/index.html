@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0b0b0b">
+    <meta name="description" content="Techno Advent by Sweaty Effe. A different DJ set every day, ~30 min each. November 30–December 24, 2026.">
+    <meta property="og:title" content="Techno Advent — Sweaty Effe">
+    <meta property="og:description" content="A different techno set every day, ~30 min each. November 30–December 24, 2026.">
+    <meta property="og:type" content="website">
+    <title>Techno Advent — Sweaty Effe</title>
+    <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./advent.css">
+    <script src="./sets.js" defer></script>
+    <script src="./calendar.js" defer></script>
+    <script src="./advent.js" defer></script>
+    <script src="./snow.js" defer></script>
+    <script src="./header-scene.js" defer></script>
+  </head>
+  <body class="advent-shell">
+    <a class="skip-link" href="#calendar-scroll">Skip to calendar</a>
+    <canvas id="snow" aria-hidden="true"></canvas>
+    <div class="advent-page">
+      <header class="topbar">
+        <a class="wordmark" href="../../#music" aria-label="Sweaty Effe music">sweaty.effe</a>
+        <div class="header-scene" aria-hidden="true">
+        <svg class="scene-grass" viewBox="0 0 24 12" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" focusable="false"><path d="M4 11 L2 5 M8 11 L9 3 M13 11 L12 1 M17 11 L20 4 M20 11 L23 8"/></svg>
+        <svg class="scene-actor reindeer" viewBox="0 0 112 68" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+          <g class="reindeer-body">
+            <path class="reindeer-leg reindeer-leg-back-far" d="M42 42 L48 50 L43 60 L47 60"/>
+            <path class="reindeer-leg reindeer-leg-front-far" d="M62 42 L59 51 L65 59 L69 59"/>
+            <path class="reindeer-tail" d="M31 36 L23 30 L25 37 L32 40"/>
+            <path fill="var(--background)" d="M31 35 Q45 29 63 34 L72 32 L75 39 L70 43 Q52 47 32 41 Z"/>
+            <g class="reindeer-head">
+              <path fill="var(--background)" d="M63 34 L77 22 L89 23 L97 27 L89 31 L82 30 L71 42 L64 42 M78 22 L72 16 L72 23 L77 26"/>
+              <path d="M83 22 L80 11 L75 6 M80 11 L86 6 M79 9 L80 3 M88 23 L89 12 L96 7 M89 12 L86 8 M94 8 L94 3"/>
+              <circle class="reindeer-eye" cx="88" cy="26" r="1" fill="currentColor" stroke="none"/>
+              <g class="reindeer-laugh-face"><path d="M85 26 Q88 22 91 26 M90 29 Q92 35 96 30"/></g>
+            </g>
+            <path class="reindeer-leg reindeer-leg-back" d="M36 41 L30 49 L34 59 L38 59"/>
+            <path class="reindeer-leg reindeer-leg-front" d="M68 41 L73 49 L68 60 L72 60"/>
+          </g>
+        </svg>
+        <svg class="scene-actor santa" viewBox="0 0 64 72" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+          <g class="santa-body">
+            <path class="santa-leg santa-leg-far" d="M25 47 L22 57 L27 63 L32 63"/>
+            <path d="M17 17 L24 5 Q35 5 39 17 M17 17 Q29 13 40 17 L40 21 L17 21 Z"/>
+            <circle cx="23" cy="5" r="2.5"/>
+            <path d="M20 21 L19 28 L22 33 M38 21 L39 25 L44 27 L39 29 L37 33 M20 28 Q27 32 37 29 L35 38 L29 36 L25 39 L21 34 Z"/>
+            <circle class="santa-eye" cx="35" cy="24" r=".8" fill="currentColor" stroke="none"/>
+            <path class="santa-eyebrow" d="M32 22 L37 22"/>
+            <path fill="var(--background)" d="M22 35 Q16 39 15 49 Q26 53 39 49 L35 36"/>
+            <path d="M17 44 L37 44 M26 42 L31 42 L31 47 L26 47 Z M20 36 L13 41 L14 49"/>
+            <g class="santa-arm">
+              <path d="M35 36 L43 43 L43 52 M41 52 L45 52"/>
+              <path class="santa-fist" fill="var(--background)" d="M40 50 L45 50 L46 53 L41 54 Z M42 50 L42 52 M44 50 L44 52"/>
+            </g>
+            <path class="santa-leg santa-leg-near" d="M34 49 L36 57 L32 64 L38 64"/>
+            <g class="santa-anger"><path d="M45 8 L45 12 L49 12 M53 15 L49 15 L49 19 M42 16 L42 20 L46 20"/></g>
+          </g>
+        </svg>
+        <span class="scene-caption reindeer-laugh">ha ha ha!</span>
+        <span class="scene-caption santa-shout">GRRR!</span>
+        </div>
+      </header>
+
+      <main class="advent-main">
+        <section class="intro" aria-labelledby="advent-title">
+          <h1 id="advent-title">techno advent</h1>
+          <p class="intro-details">30 Nov — 24 Dec 2026 · ~30 min</p>
+          <div class="daily-links">
+            <a id="play-latest" class="play-link" href="./today/">Play latest set</a>
+            <button id="copy-link" class="text-button" type="button" hidden>Copy daily link</button>
+          </div>
+          <p id="copy-status" class="copy-status" role="status"></p>
+          <div id="manual-copy" hidden><label for="daily-link">Copy this daily link</label><input id="daily-link" type="url" readonly></div>
+        </section>
+
+        <section id="calendar" class="calendar-section" aria-labelledby="calendar-title">
+          <div class="calendar-heading">
+            <h2 id="calendar-title">Sets</h2>
+            <p id="release-count" role="status"></p>
+          </div>
+          <div id="calendar-scroll" class="calendar-scroll" tabindex="0" role="region" aria-label="Scrollable advent calendar">
+            <ol id="calendar-grid" class="calendar-grid" aria-label="Daily techno sets, November 30 to December 24"></ol>
+            <p id="calendar-error" class="calendar-note" role="alert" hidden></p>
+            <noscript><p class="calendar-note">Enable JavaScript to see the calendar, or listen directly: <a href="https://on.soundcloud.com/fPo7c92HyuIy5wChZ9">November 30</a> · <a href="https://on.soundcloud.com/5xxP1VgvHOnhbCalrb">December 1</a>.</p></noscript>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">today’s set is coming soon... maybe</footer>
+    </div>
+  </body>
+</html>

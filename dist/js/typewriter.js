@@ -133,7 +133,7 @@
   preference.addEventListener("change", () => renderSection());
   modeSelector.hidden = false;
   // Il browser può ripristinare il selettore dopo una navigazione indietro.
-  mode = modeSwitch.checked ? "music" : "dev";
+  mode = modeSwitch.checked || window.location.hash === "#music" ? "music" : "dev";
   name.textContent = profiles[mode].username;
   renderSection(true);
 })();

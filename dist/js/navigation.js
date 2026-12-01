@@ -117,7 +117,12 @@
   }
 
   // Gli anchor nativi mantengono link condivisibili e cronologia avanti/indietro.
-  window.addEventListener("hashchange", () => render());
+  window.addEventListener("hashchange", () => {
+    if (window.location.hash === "#music" && !modeSwitch.checked) {
+      modeSwitch.checked = true;
+      modeSwitch.dispatchEvent(new Event("change"));
+    } else render();
+  });
   modeSwitch.addEventListener("change", () => render());
   preference.addEventListener("change", () => render(true));
   render();
