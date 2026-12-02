@@ -13,6 +13,7 @@
     <link rel="stylesheet" href="./advent.css">
     <script src="./sets.js" defer></script>
     <script src="./calendar.js" defer></script>
+    <script src="./tracklist.js" defer></script>
     <script src="./advent.js" defer></script>
     <script src="./snow.js" defer></script>
     <script src="./header-scene.js" defer></script>
@@ -91,5 +92,28 @@
 
       <footer class="footer">today’s set is coming soon... maybe</footer>
     </div>
+    <dialog id="tracklist-dialog" class="tracklist-dialog" aria-labelledby="tracklist-title" aria-describedby="tracklist-description">
+      <div class="tracklist-backdrop" aria-hidden="true"></div>
+      <section class="tracklist-panel">
+        <header class="tracklist-header">
+          <div id="tracklist-artwork" class="tracklist-artwork door-artwork-frame" hidden>
+            <img id="tracklist-image" class="door-artwork" alt="" decoding="async">
+          </div>
+          <div class="tracklist-heading">
+            <p id="tracklist-date" class="tracklist-eyebrow"></p>
+            <h2 id="tracklist-title" tabindex="-1" autofocus></h2>
+          </div>
+          <button id="tracklist-close" class="tracklist-close" type="button" aria-label="Close tracklist">×</button>
+        </header>
+        <div class="tracklist-intro">
+          <p id="tracklist-description">Dig the tracks. Support the artists.</p>
+          <a id="tracklist-play" class="tracklist-play" target="_blank" rel="noopener noreferrer">Listen on SoundCloud <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="tracklist-scroll" tabindex="0" role="region" aria-label="Tracklist">
+          <ol id="tracklist-tracks" class="tracklist-tracks"></ol>
+        </div>
+        <footer class="tracklist-footer"><span id="tracklist-count"></span><span>Buy on Bandcamp ↗</span></footer>
+      </section>
+    </dialog>
   </body>
 </html>

@@ -1,13 +1,44 @@
 // Add each day's SoundCloud link here, then publish dist/ again.
 // Each day supports image and imageAlt fields; leave image empty until artwork is ready.
+// Optional tracks: [{ artist, title, bandcamp }], in playlist order.
 // Dates open at midnight in Europe/Rome. Future links stay locked in the UI.
 window.ADVENT_CONFIG = {
   startDate: "2026-12-01",
   endDate: "2026-12-24",
   timeZone: "Europe/Rome",
   sets: {
-    "2026-12-01": { url: "https://on.soundcloud.com/fPo7c92HyuIy5wChZ9", title: "Transmission 01", image: "./images/day-01-crystal-rings.png", imageAlt: "Two silver rings with rough rock crystals on glossy black" },
-    "2026-12-02": { url: "https://on.soundcloud.com/5xxP1VgvHOnhbCalrb", title: "Transmission 02", image: "./images/day-02-earrings.png", imageAlt: "Two miniature toilet-paper earrings in the lower-left corner on black" },
+    "2026-12-01": {
+      url: "https://on.soundcloud.com/fPo7c92HyuIy5wChZ9", title: "Transmission 01",
+      image: "./images/day-01-crystal-rings.png", imageAlt: "Two silver rings with rough rock crystals on glossy black",
+      tracks: [
+        { artist: "Danny Wabbit", title: "An Homage To House", bandcamp: "https://rawppl.bandcamp.com/track/an-homage-to-house" },
+        { artist: "DJ Fuckoff", title: "imma freak", bandcamp: "https://ec2a.bandcamp.com/track/imma-freak" },
+        { artist: "DJ HEARTSTRING & BAUGRUPPE90", title: "What Music Felt Like In 2007", bandcamp: "https://djheartstring.bandcamp.com/track/what-music-felt-like-in-2007" },
+        { artist: "Burden", title: "B001 (Original Mix)", bandcamp: "https://burdenbandcamp.bandcamp.com/track/b001-original-mix" },
+        { artist: "Linus Villa", title: "Rain", bandcamp: "https://linusvilla.bandcamp.com/track/rain" },
+        { artist: "Aarayáh", title: "Hide", bandcamp: "https://prtlwrx.bandcamp.com/track/hide" },
+        { artist: "Daphni", title: "Shifty", bandcamp: "https://caribouband.bandcamp.com/track/shifty" },
+        { artist: "Glaskin feat. Malwina", title: "Reverb", bandcamp: "https://kysh.bandcamp.com/track/glaskin-reverb-feat-malwina" },
+        { artist: "BASHKKA", title: "DeFol (Nene H Remix)", bandcamp: "https://umay.bandcamp.com/track/defol-nene-h-remix" },
+        { artist: "Kenji Hina", title: "The City Rulez", bandcamp: "https://molekul.bandcamp.com/track/the-city-rulez" }
+      ]
+    },
+    "2026-12-02": {
+      url: "https://on.soundcloud.com/5xxP1VgvHOnhbCalrb", title: "Transmission 02",
+      image: "./images/day-02-earrings.png", imageAlt: "Two miniature toilet-paper earrings in the lower-left corner on black",
+      tracks: [
+        { artist: "DJ これからの緊急災害", title: "Detroit Remain", bandcamp: "https://carouse.bandcamp.com/track/detroit-remain" },
+        { artist: "Skodde", title: "Ditto Walk", bandcamp: "https://skodde.bandcamp.com/track/ditto-walk" },
+        { artist: "VOICEX", title: "Frequency is a Law", bandcamp: "https://boisha.bandcamp.com/track/frequency-is-a-law" },
+        { artist: "Peachlyfe", title: "Fly Boi (CAIVA Remix)", bandcamp: "https://boisha.bandcamp.com/track/fly-boi-caiva-remix" },
+        { artist: "Nene H", title: "Intoxicated With Love (Original Mix)", bandcamp: "https://intrepidskin.bandcamp.com/track/intoxicated-with-love" },
+        { artist: "Roll Dann", title: "Laboratory (Original Mix)", bandcamp: "https://mord.bandcamp.com/track/laboratory" },
+        { artist: "Mark Broom", title: "Raw", bandcamp: "https://markbroom.bandcamp.com/track/raw" },
+        { artist: "Ansome", title: "The Smell Of Rabble (Original Mix)", bandcamp: "https://perctrax.bandcamp.com/track/the-smell-of-rabble" },
+        { artist: "JoeFarr", title: "Dedicate", bandcamp: "https://artsrecordings.bandcamp.com/track/dedicate" },
+        { artist: "Merino", title: "Those Days (Verraco Remix)", bandcamp: "https://herrensauna.bandcamp.com/track/merino-those-days-verraco-remix" }
+      ]
+    },
     "2026-12-03": { url: "", title: "", image: "", imageAlt: "" },
     "2026-12-04": { url: "", title: "", image: "", imageAlt: "" },
     "2026-12-05": { url: "", title: "", image: "", imageAlt: "" },

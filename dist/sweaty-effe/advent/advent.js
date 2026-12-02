@@ -5,6 +5,7 @@
   const grid = document.getElementById("calendar-grid");
   const dailyURL = new URL("./today/", window.location.href).href;
   let renderedDate;
+  let visibleDays = new Map();
 
   function render() {
     try {
@@ -23,8 +24,10 @@
       }
       document.getElementById("release-count").textContent = `${released.length} / ${days.length} available`;
       const fragment = document.createDocumentFragment();
+      visibleDays = new Map(days.filter(day => day.date <= today && day.url).map(day => [day.date, day]));
       days.forEach(day => {
         const available = day.date <= today && day.url;
+        const hasTracklist = available && day.tracks.length && window.AdventTracklist?.supported;
         const locked = day.date > today;
         const item = document.createElement("li");
         const door = document.createElement(available ? "a" : "div");
@@ -32,8 +35,13 @@
         door.dataset.state = available ? "released" : locked ? "locked" : "pending";
         if (day.date === today) { door.dataset.today = "true"; door.setAttribute("aria-current", "date"); }
         if (available) door.href = day.url;
-        const status = available ? "play" : locked ? "—" : "soon";
-        door.setAttribute("aria-label", `${day.label}${day.date === today ? ", today" : ""}: ${available ? "play set on SoundCloud" : locked ? "locked" : "awaiting upload"}`);
+        if (hasTracklist) {
+          door.dataset.date = day.date;
+          door.setAttribute("aria-haspopup", "dialog");
+          door.setAttribute("aria-controls", "tracklist-dialog");
+        }
+        const status = hasTracklist ? "tracklist" : available ? "play" : locked ? "—" : "soon";
+        door.setAttribute("aria-label", `${day.label}${day.date === today ? ", today" : ""}: ${hasTracklist ? "open tracklist" : available ? "play set on SoundCloud" : locked ? "locked" : "awaiting upload"}`);
         const top = document.createElement("div");
         top.className = "door-top";
         const date = document.createElement("time");
@@ -47,7 +55,7 @@
         const symbol = document.createElement("span");
         symbol.className = "door-symbol";
         symbol.setAttribute("aria-hidden", "true");
-        symbol.textContent = available ? "▶" : "";
+        symbol.textContent = hasTracklist ? "+" : available ? "▶" : "";
         bottom.append(label, symbol);
         door.append(top);
         if (day.image) {
@@ -83,6 +91,9 @@
   grid.addEventListener("click", event => {
     const selected = event.target.closest("a.door");
     if (!selected) return;
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button) return;
+    const day = visibleDays.get(selected.dataset.date);
+    if (day && window.AdventTracklist.open(day)) event.preventDefault();
     grid.querySelectorAll("[data-selected]").forEach(door => delete door.dataset.selected);
     selected.dataset.selected = "true";
   });

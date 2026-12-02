@@ -18,6 +18,15 @@
     return `${value("year")}-${value("month")}-${value("day")}`;
   }
 
+  function bandcampURL(value) {
+    try {
+      const url = new URL(value);
+      return url.protocol === "https:" && !url.username && !url.password &&
+        url.hostname.endsWith(".bandcamp.com") && /^\/(track|album)\/[^/]+\/?$/.test(url.pathname)
+        ? url.href : null;
+    } catch { return null; }
+  }
+
   function getDays(config) {
     const result = [];
     const date = new Date(`${config.startDate}T00:00:00Z`);
@@ -31,7 +40,10 @@
         date: key, number: result.length + 1,
         label: date.toLocaleDateString("en-GB", { day: "2-digit", month: "short", timeZone: "UTC" }),
         image: set?.image?.trim() || "", imageAlt: set?.imageAlt?.trim() || "",
-        url: soundcloudURL(set?.url), title: set?.title?.trim() || `Transmission ${String(result.length + 1).padStart(2, "0")}`
+        url: soundcloudURL(set?.url), title: set?.title?.trim() || `Transmission ${String(result.length + 1).padStart(2, "0")}`,
+        tracks: Array.isArray(set?.tracks) ? set.tracks
+          .filter(track => typeof track?.title === "string" && track.title.trim() && typeof track.artist === "string")
+          .map(track => ({ title: track.title.trim(), artist: track.artist.trim(), bandcamp: bandcampURL(track.bandcamp) })) : []
       });
       date.setUTCDate(date.getUTCDate() + 1);
     }
@@ -45,5 +57,5 @@
     return { today, days, released, latest: released.at(-1) || null };
   }
 
-  window.AdventCalendar = { soundcloudURL, dateInZone, getDays, getState };
+  window.AdventCalendar = { soundcloudURL, bandcampURL, dateInZone, getDays, getState };
 })();
