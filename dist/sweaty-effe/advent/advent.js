@@ -33,24 +33,13 @@
         if (day.date === today) { door.dataset.today = "true"; door.setAttribute("aria-current", "date"); }
         if (available) door.href = day.url;
         const status = available ? "play" : locked ? "—" : "soon";
-        const trackName = `F - #${day.number}`;
-        door.setAttribute("aria-label", `${trackName}, ${day.label}${day.date === today ? ", today" : ""}: ${available ? "play set on SoundCloud" : locked ? "locked" : "awaiting upload"}`);
+        door.setAttribute("aria-label", `${day.label}${day.date === today ? ", today" : ""}: ${available ? "play set on SoundCloud" : locked ? "locked" : "awaiting upload"}`);
         const top = document.createElement("div");
         top.className = "door-top";
         const date = document.createElement("time");
         date.dateTime = day.date;
         date.textContent = day.label;
         top.append(date);
-        const number = document.createElement("span");
-        number.className = "door-number";
-        const emoji = document.createElement("span");
-        emoji.className = "door-emoji";
-        emoji.setAttribute("aria-hidden", "true");
-        emoji.textContent = available ? "💦" : "❄️";
-        const track = document.createElement("span");
-        track.className = "door-track";
-        track.textContent = trackName;
-        number.append(emoji, document.createTextNode(" "), track);
         const bottom = document.createElement("div");
         bottom.className = "door-bottom";
         const label = document.createElement("span");
@@ -60,7 +49,25 @@
         symbol.setAttribute("aria-hidden", "true");
         symbol.textContent = available ? "▶" : "";
         bottom.append(label, symbol);
-        door.append(top, number, bottom);
+        door.append(top);
+        if (day.image) {
+          const frame = document.createElement("div");
+          frame.className = "door-artwork-frame";
+          const artwork = document.createElement("img");
+          artwork.className = "door-artwork";
+          artwork.src = day.image;
+          artwork.alt = day.imageAlt;
+          artwork.loading = "lazy";
+          artwork.decoding = "async";
+          door.classList.add("door-with-artwork");
+          artwork.addEventListener("error", () => {
+            frame.remove();
+            door.classList.remove("door-with-artwork");
+          }, { once: true });
+          frame.append(artwork);
+          door.append(frame);
+        }
+        door.append(bottom);
         item.append(door);
         fragment.append(item);
       });
@@ -72,6 +79,13 @@
       document.getElementById("calendar-error").hidden = false;
     }
   }
+
+  grid.addEventListener("click", event => {
+    const selected = event.target.closest("a.door");
+    if (!selected) return;
+    grid.querySelectorAll("[data-selected]").forEach(door => delete door.dataset.selected);
+    selected.dataset.selected = "true";
+  });
 
   const copy = document.getElementById("copy-link");
   copy.hidden = false;

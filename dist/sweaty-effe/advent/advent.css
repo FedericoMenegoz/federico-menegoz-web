@@ -74,20 +74,19 @@ h1 { margin: 0; font-size: clamp(24px, 4vw, 32px); line-height: 1.3; font-weight
 .calendar-scroll:focus-visible { outline: 1px dashed var(--muted); outline-offset: -6px; }
 .calendar-heading { display: flex; flex-shrink: 0; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 12px; margin-bottom: 14px; }
 .calendar-heading h2, .calendar-heading p { margin: 0; color: var(--muted); font-size: 13px; font-weight: 400; }
-.calendar-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1px; margin: 0; padding: 1px; list-style: none; background: var(--border); }
+.calendar-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1px; margin: 0; padding: 1px; list-style: none; background: transparent; }
 .calendar-grid li { min-width: 0; }
 .door { display: flex; flex-direction: column; position: relative; width: 100%; height: 100%; min-height: 114px; min-height: max(114px, 16dvh); padding: 14px 16px; background: var(--background); color: var(--muted); text-decoration: none; }
+.door-with-artwork { overflow: hidden; background: #000; }
+.door-artwork-frame { position: relative; overflow: hidden; width: 100%; aspect-ratio: 1.2; margin-block: 8px; flex-shrink: 0; }
+.door-artwork { position: absolute; left: -14%; bottom: -20%; width: 220%; max-width: none; height: auto; pointer-events: none; }
+.door-artwork[src$="day-02-earrings.png"] { width: 275%; left: -19%; bottom: -38%; }
+.door-with-artwork .door-bottom { justify-content: flex-end; }
 .door-top { font-size: 14px; line-height: 1.4; }
-.door-number { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; margin: 10px 0; font-size: 16px; line-height: 1.4; font-weight: 400; }
-.door-emoji { font-size: 20px; line-height: 1; }
-.door-track { white-space: nowrap; }
 .door-bottom { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: auto; font-size: 13px; line-height: 1.4; }
 .door-symbol { font-size: 10px; }
 .door[data-state="released"] { color: var(--foreground); }
-a.door:hover { background: #171717; }
-a.door:hover .door-number { text-decoration: underline; text-underline-offset: 4px; }
 .door[data-today="true"] { box-shadow: inset 0 2px var(--accent); }
-.door[data-today="true"] .door-number { color: var(--accent); }
 .calendar-note { margin: 16px 0 0; color: var(--muted); font-size: 13px; line-height: 1.7; }
 .footer { flex-shrink: 0; padding: 20px 0 max(24px, env(safe-area-inset-bottom)); color: var(--muted); font-size: 13px; line-height: 1.5; }
 .redirect-shell { display: grid; place-items: center; min-height: 100svh; padding: 24px; }
@@ -104,7 +103,6 @@ a.door:hover .door-number { text-decoration: underline; text-underline-offset: 4
   .copy-status:not(:empty) { margin-top: 8px; }
   .calendar-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .door { min-height: 110px; padding: 14px; }
-  .door-number { font-size: 14px; }
 }
 @media (max-height: 520px) {
   .topbar { min-height: 92px; }
@@ -115,4 +113,46 @@ a.door:hover .door-number { text-decoration: underline; text-underline-offset: 4
   .calendar-heading { margin-bottom: 6px; }
   .calendar-scroll { --edge-fade: 12px; }
   .scene-caption { bottom: 68px; padding-block: 2px; }
+}
+
+/* Resting cards recede; the current day and active interactions stay clear. */
+.door { opacity: .72; transition: opacity 180ms ease; }
+.door:hover, .door:focus-visible, .door:active, .door[data-selected="true"], .door[data-today="true"] { opacity: 1; }
+
+/* A left-hinged flap opens once to reveal today's released track. */
+.door[data-today="true"][data-state="released"]::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  border: 0;
+  background: #101010;
+  transform-origin: left center;
+  backface-visibility: hidden;
+  animation: daily-door-open 1600ms cubic-bezier(.22, .7, .2, 1) 3100ms both;
+}
+/* The smile holds, dissolves fully, then the separate flap opens. */
+.door[data-today="true"][data-state="released"]::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  background: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%224%22%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2246%22%2F%3E%3Cellipse%20cx%3D%2234%22%20cy%3D%2236%22%20rx%3D%225%22%20ry%3D%229%22%2F%3E%3Cellipse%20cx%3D%2266%22%20cy%3D%2236%22%20rx%3D%225%22%20ry%3D%229%22%2F%3E%3Cpath%20d%3D%22M24%2057%20C28%2085%2072%2085%2076%2057%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E") center / 52% auto no-repeat;
+  animation: daily-smile-dissolve 3000ms linear both;
+}
+@keyframes daily-smile-dissolve {
+  0%, 20% { opacity: 1; }
+  100% { opacity: 0; }
+}
+@keyframes daily-door-open {
+  0% { transform: perspective(650px) rotateY(0deg); opacity: 1; }
+  75% { opacity: 1; }
+  100% { transform: perspective(650px) rotateY(-105deg); opacity: 0; visibility: hidden; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .door { transition: none; }
+  .door[data-today="true"][data-state="released"]::before,
+  .door[data-today="true"][data-state="released"]::after { animation: none; display: none; }
 }
