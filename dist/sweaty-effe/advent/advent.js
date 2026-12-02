@@ -12,6 +12,7 @@
       const { getState } = window.AdventCalendar;
       const { today, days, released, latest } = getState(config);
       if (today === renderedDate) return;
+      document.getElementById("today-pending").hidden = !days.some(day => day.date === today && !day.url);
       const play = document.getElementById("play-latest");
       if (latest) {
         play.href = dailyURL;

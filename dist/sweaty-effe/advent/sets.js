@@ -39,7 +39,23 @@ window.ADVENT_CONFIG = {
         { artist: "Merino", title: "Those Days (Verraco Remix)", bandcamp: "https://herrensauna.bandcamp.com/track/merino-those-days-verraco-remix" }
       ]
     },
-    "2026-12-03": { url: "", title: "", image: "", imageAlt: "" },
+    "2026-12-03": {
+      url: "https://on.soundcloud.com/cpTP0MemSeGPJdwDtA", title: "Transmission 03",
+      image: "./images/day-03-marble-cat-v2.png", imageAlt: "White marble beckoning cat on a glossy black background",
+      tracks: [
+        { artist: "Glenn Astro", title: "Round Three", bandcamp: "https://glennastro.bandcamp.com/track/round-three-2" },
+        { artist: "AYA", title: "a fflash gun for a ffiver", bandcamp: "https://physicallysick3.bandcamp.com/track/a-fflash-gun-for-a-ffiver" },
+        { artist: "ABSL & Simo Cell", title: "Put Less", bandcamp: "https://voitax.bandcamp.com/track/put-less" },
+        { artist: "Daisuke Tanabe", title: "for the twin", bandcamp: "https://daisuketanabe.bandcamp.com/track/for-the-twin" },
+        { artist: "TSVI", title: "Sospiro Sospirando", bandcamp: "https://tsvi.bandcamp.com/track/tsvi-sospiro-sospirando" },
+        { artist: "Drawbridge", title: "Mama, am I dreaming ?", bandcamp: "https://electricshapes.bandcamp.com/track/mama-am-i-dreaming" },
+        { artist: "Dream Sequence", title: "Changement", bandcamp: "https://dreamsequence3000.bandcamp.com/track/changement" },
+        { artist: "Morelia, WILDERÍCH", title: "Show My Ass (VIP)", bandcamp: "https://morelia.bandcamp.com/track/show-my-ass-vip" },
+        { artist: "Daisuke Tanabe", title: "hard off haul", bandcamp: "https://daisuketanabe.bandcamp.com/track/hard-off-haul" },
+        { artist: "Steamboi", title: "Scary but cute", bandcamp: "https://steamboi.bandcamp.com/album/honey-are-you-here" },
+        { artist: "Sound System Automatic", title: "Asherah's Love (Ambient Mix)", bandcamp: "https://ssamusic.bandcamp.com/track/asherahs-love-ambient-mix" }
+      ]
+    },
     "2026-12-04": { url: "", title: "", image: "", imageAlt: "" },
     "2026-12-05": { url: "", title: "", image: "", imageAlt: "" },
     "2026-12-06": { url: "", title: "", image: "", imageAlt: "" },
