@@ -56,7 +56,10 @@ window.ADVENT_CONFIG = {
         { artist: "Sound System Automatic", title: "Asherah's Love (Ambient Mix)", bandcamp: "https://ssamusic.bandcamp.com/track/asherahs-love-ambient-mix" }
       ]
     },
-    "2026-12-04": { url: "", title: "", image: "", imageAlt: "" },
+    "2026-12-04": {
+      url: "https://on.soundcloud.com/vqQ3FUyvAOJYqlnMHx", title: "Transmission 04",
+      image: "./images/day-04-black-nails-hand.png", imageAlt: "A hand with glossy black nail polish pointing down to the right on reflective black"
+    },
     "2026-12-05": { url: "", title: "", image: "", imageAlt: "" },
     "2026-12-06": { url: "", title: "", image: "", imageAlt: "" },
     "2026-12-07": { url: "", title: "", image: "", imageAlt: "" },
