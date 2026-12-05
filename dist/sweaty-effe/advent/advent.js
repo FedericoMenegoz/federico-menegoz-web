@@ -62,7 +62,7 @@
         symbol.textContent = hasTracklist ? "+" : available ? "▶" : "";
         bottom.append(label, symbol);
         door.append(top);
-        if (day.image) {
+        if (available && day.image) {
           const frame = document.createElement("div");
           frame.className = "door-artwork-frame";
           const artwork = document.createElement("img");

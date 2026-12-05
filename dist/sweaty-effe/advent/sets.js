@@ -86,7 +86,22 @@ window.ADVENT_CONFIG = {
         { artist: "Overmono", title: "If U Ever (Original Mix)", bandcamp: "https://overmono.bandcamp.com/track/if-u-ever" }
       ]
     },
-    "2026-12-06": { url: "", title: "", image: "", imageAlt: "" },
+    "2026-12-06": {
+      url: "https://on.soundcloud.com/JcsDMBqnu94A6FLvkK", title: "Transmission 06",
+      image: "./images/day-06-red-fiat-panda.png", imageAlt: "A classic red first-generation Fiat Panda in three-quarter view on reflective black",
+      tracks: [
+        {"artist": "Bours?", "title": "Salsita", "bandcamp": "https://rawppl.bandcamp.com/track/salsita"},
+        {"artist": "Danny Wabbit", "title": "The Man With The Sauce (Original Mix)", "bandcamp": "https://onirecordings.bandcamp.com/track/the-man-with-the-sauce-original-mix"},
+        {"artist": "swooh & BXTR", "title": "Say You Will (BXTR Remix)", "bandcamp": "https://rawppl.bandcamp.com/track/say-you-will-bxtr-remix"},
+        {"artist": "Sicion & Maris Shilton", "title": "The Outset", "bandcamp": "https://rawppl.bandcamp.com/track/the-outset"},
+        {"artist": "Vixen", "title": "Maladaptive Daydreamer (Schacke's Swedish Forest Mix)", "bandcamp": ""},
+        {"artist": "Glok", "title": "I Miss Getting Drunk", "bandcamp": "https://valor-series.bandcamp.com/track/i-miss-getting-drunk"},
+        {"artist": "Rizla Ops", "title": "Physiker", "bandcamp": "https://voitax.bandcamp.com/track/physiker"},
+        {"artist": "Klaps", "title": "Se Cura", "bandcamp": "https://deadlinerec.bandcamp.com/track/se-cura"},
+        {"artist": "PŌNKY", "title": "PENTHOUSE SIDEQUEST", "bandcamp": "https://bcco.bandcamp.com/track/penthouse-sidequest"},
+        {"artist": "Nathan Alexander", "title": "Breakdown", "bandcamp": "https://hardlinesounds.bandcamp.com/track/breakdown"}
+      ]
+    },
     "2026-12-07": { url: "", title: "", image: "", imageAlt: "" },
     "2026-12-08": { url: "", title: "", image: "", imageAlt: "" },
     "2026-12-09": { url: "", title: "", image: "", imageAlt: "" },
