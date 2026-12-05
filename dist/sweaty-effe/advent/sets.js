@@ -72,7 +72,20 @@ window.ADVENT_CONFIG = {
         { artist: "Len Faki", title: "Sexuality (My Reality)", bandcamp: "https://lenfaki.bandcamp.com/track/sexuality-my-reality" }
       ]
     },
-    "2026-12-05": { url: "", title: "", image: "", imageAlt: "" },
+    "2026-12-05": {
+      url: "https://soundcloud.com/sweaty-effe/f-5/s-z7UC05PgoXk", title: "Transmission 05",
+      image: "./images/day-05-embers.png", imageAlt: "A small cluster of glowing wood embers covered in white ash on reflective black",
+      tracks: [
+        { artist: "Ballet Mechanique", title: "Echo Catcher", bandcamp: "https://epmmusic.bandcamp.com/track/echo-catcher-2" },
+        { artist: "LDLDN", title: "General Principle", bandcamp: "https://naturalfrequencyrecords.bandcamp.com/track/general-principle" },
+        { artist: "Call Super", title: "All We Have Is Glue", bandcamp: "https://callsuper.bandcamp.com/track/all-we-have-is-glue" },
+        { artist: "Make A Dance", title: "Young Man", bandcamp: "https://makeadance.bandcamp.com/track/young-man" },
+        { artist: "Dauwd", title: "Idris (Original Mix)", bandcamp: "https://psssh.bandcamp.com/track/idris" },
+        { artist: "Dawn Razor", title: "Cutz Kids", bandcamp: "https://holdinghandsrecords.bandcamp.com/track/cutz-kids" },
+        { artist: "Efdemin", title: "Signal to Noise", bandcamp: "https://ostgut.bandcamp.com/track/signal-to-noise" },
+        { artist: "Overmono", title: "If U Ever (Original Mix)", bandcamp: "https://overmono.bandcamp.com/track/if-u-ever" }
+      ]
+    },
     "2026-12-06": { url: "", title: "", image: "", imageAlt: "" },
     "2026-12-07": { url: "", title: "", image: "", imageAlt: "" },
     "2026-12-08": { url: "", title: "", image: "", imageAlt: "" },
