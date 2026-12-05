@@ -1,17 +1,20 @@
 (() => {
   "use strict";
 
-  const config = window.ADVENT_CONFIG;
+  let config = window.ADVENT_CONFIG;
   const grid = document.getElementById("calendar-grid");
   const dailyURL = new URL("./today/", window.location.href).href;
   let renderedDate;
+  let renderedConfig;
+  let refreshing = false;
   let visibleDays = new Map();
 
   function render() {
     try {
       const { getState } = window.AdventCalendar;
       const { today, days, released, latest } = getState(config);
-      if (today === renderedDate) return;
+      const revision = JSON.stringify(config);
+      if (today === renderedDate && revision === renderedConfig) return;
       document.getElementById("today-pending").hidden = !days.some(day => day.date === today && !day.url);
       const play = document.getElementById("play-latest");
       if (latest) {
@@ -82,6 +85,7 @@
       });
       grid.replaceChildren(fragment);
       renderedDate = today;
+      renderedConfig = revision;
       document.getElementById("calendar-error").hidden = true;
     } catch {
       document.getElementById("calendar-error").textContent = "The calendar couldn't load. Please reload to try again.";
@@ -115,9 +119,29 @@
     }
   });
 
-  render();
-  // A tab left open over midnight still unlocks the correct date in Rome.
-  setInterval(() => { if (!document.hidden) render(); }, 30000);
-  document.addEventListener("visibilitychange", () => { if (!document.hidden) render(); });
-  window.addEventListener("pageshow", render);
+  function update() {
+    if (document.hidden) return;
+    // Keep date changes working even when the network is unavailable.
+    render();
+    if (refreshing) return;
+    refreshing = true;
+    const script = document.createElement("script");
+    const source = new URL("./sets.js", window.location.href);
+    source.searchParams.set("refresh", Date.now());
+    script.src = source.href;
+    const cleanup = () => { script.remove(); refreshing = false; };
+    script.addEventListener("load", () => {
+      cleanup();
+      config = window.ADVENT_CONFIG;
+      render();
+    }, { once: true });
+    script.addEventListener("error", cleanup, { once: true });
+    document.head.append(script);
+  }
+
+  // Reload set data as well as the date: newly uploaded mixes appear in open tabs.
+  update();
+  setInterval(update, 30000);
+  document.addEventListener("visibilitychange", update);
+  window.addEventListener("pageshow", update);
 })();
