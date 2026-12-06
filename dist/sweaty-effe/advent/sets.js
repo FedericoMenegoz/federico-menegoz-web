@@ -102,7 +102,22 @@ window.ADVENT_CONFIG = {
         {"artist": "Nathan Alexander", "title": "Breakdown", "bandcamp": "https://hardlinesounds.bandcamp.com/track/breakdown"}
       ]
     },
-    "2026-12-07": { url: "", title: "", image: "", imageAlt: "" },
+    "2026-12-07": {
+      url: "https://on.soundcloud.com/25zaC6ryMG7EtXsack", title: "Transmission 07",
+      image: "./images/day-07-floating-cherub-v2.png", imageAlt: "A tiny plump curly-haired cherub with white feathered wings and an ivory drape floating in a large black space",
+      tracks: [
+        { artist: "Rhyw", title: "Engine Track", bandcamp: "https://rhyw.bandcamp.com/track/engine-track" },
+        { artist: "Midland", title: "Drift Into The Algorithm", bandcamp: "https://midlandsound.bandcamp.com/track/drift-into-the-algorithm" },
+        { artist: "Outsider", title: "Stick Shift", bandcamp: "https://outsiderspeaks.bandcamp.com/track/stick-shift" },
+        { artist: "Boulderhead", title: "I Need Space (ft. Overnite Oates)", bandcamp: "https://boulderhead.bandcamp.com/track/i-need-space-ft-overnite-oates" },
+        { artist: "Cloudsteppers (Ciel & Dan Only)", title: "Diva Loops", bandcamp: "https://x-kalay.bandcamp.com/track/diva-loops" },
+        { artist: "Dream Sequence", title: "Gary Rave", bandcamp: "https://dreamsequence3000.bandcamp.com/track/gary-rave" },
+        { artist: "Dog on Acid", title: "No Exceptions", bandcamp: "https://casualtreatment.bandcamp.com/track/no-exceptions" },
+        { artist: "Aarayáh", title: "Hide", bandcamp: "https://prtlwrx.bandcamp.com/track/hide" },
+        { artist: "Antigone & AWB", title: "Lost In Translation", bandcamp: "https://maisoncloserecords.bandcamp.com/track/antigone-lost-in-translation" },
+        { artist: "Dog on Acid", title: "No Exceptions", bandcamp: "https://casualtreatment.bandcamp.com/track/no-exceptions" }
+      ]
+    },
     "2026-12-08": { url: "", title: "", image: "", imageAlt: "" },
     "2026-12-09": { url: "", title: "", image: "", imageAlt: "" },
     "2026-12-10": { url: "", title: "", image: "", imageAlt: "" },
