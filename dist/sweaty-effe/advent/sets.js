@@ -65,10 +65,10 @@ window.ADVENT_CONFIG = {
         { artist: "lacchesi", title: "the side quest", bandcamp: "https://maisoncloserecords.bandcamp.com/track/lacchesi-the-side-quest" },
         { artist: "Vinicius Honorio", title: "Gunz Blazin", bandcamp: "https://viniciushonorio.bandcamp.com/track/gunz-blazin" },
         { artist: "Yanamaste", title: "Ohohoi", bandcamp: "https://mutual-rytm.bandcamp.com/track/ohohoi" },
-        { artist: "Dog on Acid", title: "I Used to Dream", bandcamp: "https://casualtreatment.bandcamp.com/track/i-used-to-dream" },
         { artist: "Sicion", title: "Collide", bandcamp: "https://rawppl.bandcamp.com/track/collide" },
         { artist: "Danny Wabbit", title: "Cash Or Credit (Original Mix)", bandcamp: "https://onirecordings.bandcamp.com/track/cash-or-credit-original-mix" },
         { artist: "Nørbak", title: "Lobo", bandcamp: "https://biterecords.bandcamp.com/track/lobo" },
+        { artist: "Dog on Acid", title: "I Used to Dream", bandcamp: "https://casualtreatment.bandcamp.com/track/i-used-to-dream" },
         { artist: "Len Faki", title: "Sexuality (My Reality)", bandcamp: "https://lenfaki.bandcamp.com/track/sexuality-my-reality" }
       ]
     },
