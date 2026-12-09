@@ -118,8 +118,29 @@ window.ADVENT_CONFIG = {
         { artist: "Dog on Acid", title: "No Exceptions", bandcamp: "https://casualtreatment.bandcamp.com/track/no-exceptions" }
       ]
     },
-    "2026-12-08": { url: "", title: "", image: "", imageAlt: "" },
-    "2026-12-09": { url: "", title: "", image: "", imageAlt: "" },
+    "2026-12-08": {
+      url: "https://on.soundcloud.com/QZLgzxPu6DEHH9IGwA", title: "Transmission 08",
+      image: "./images/day-08-mary-belt-massager.png", imageAlt: "A ceramic Virgin Mary in ivory and blue robes using a vintage vibrating belt massager with wooden rollers on reflective black",
+      tracks: []
+    },
+    "2026-12-09": {
+      url: "https://on.soundcloud.com/5TxKhJFQ9wsfoW7UYj", title: "Transmission 09",
+      image: "./images/day-09-rotary-phone.png", imageAlt: "An ivory vintage rotary-dial telephone with a coiled cord on reflective black",
+      tracks: [
+        { artist: "Steffi", title: "Soul Slapper", bandcamp: "https://ostgut.bandcamp.com/track/soul-slapper" },
+        { artist: "AK1", title: "Headhunter", bandcamp: "https://molekul.bandcamp.com/track/headhunter" },
+        { artist: "Chlär", title: "Internet Soulmate", bandcamp: "https://primalinstinctrec.bandcamp.com/track/internet-soulmate" },
+        { artist: "ZARY", title: "Hollow Soul", bandcamp: "" },
+        { artist: "Chlär", title: "Internet Soulmate", bandcamp: "https://primalinstinctrec.bandcamp.com/track/internet-soulmate" },
+        { artist: "b.mod", title: "Phone Lines (Original Mix)", bandcamp: "https://artsrecordings.bandcamp.com/track/phone-lines" },
+        { artist: "Alexander Johansson & Mattias Fridell", title: "TWK", bandcamp: "https://truncate.bandcamp.com/track/twk" },
+        { artist: "Ellen Allien", title: "Free Society (EA Edit 2)", bandcamp: "https://ellenallien.bandcamp.com/track/free-society-ea-edit-2" },
+        { artist: "RAYO", title: "Now (Original Mix)", bandcamp: "https://prospectrec.bandcamp.com/track/rayo-ita-now-original-mix" },
+        { artist: "Ken Ishii", title: "Liver Blow (SUDO Remix)", bandcamp: "https://kenishii.bandcamp.com/track/liver-blow-sudo-remix" },
+        { artist: "RAYO", title: "Now (Original Mix)", bandcamp: "https://prospectrec.bandcamp.com/track/rayo-ita-now-original-mix" },
+        { artist: "Mario Montero", title: "Red Umhlaba (Original Mix)", bandcamp: "" }
+      ]
+    },
     "2026-12-10": { url: "", title: "", image: "", imageAlt: "" },
     "2026-12-11": { url: "", title: "", image: "", imageAlt: "" },
     "2026-12-12": { url: "", title: "", image: "", imageAlt: "" },

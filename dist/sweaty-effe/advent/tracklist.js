@@ -27,19 +27,28 @@
   }
 
   function open(day) {
-    if (!supported || !day.tracks.length) return false;
+    if (!supported || !day.url) return false;
     if (dialog.open) return true;
     stopAnimations();
     closing = false;
     document.getElementById("tracklist-title").textContent = day.title;
     document.getElementById("tracklist-date").textContent = `${day.label} / Techno Advent`;
     document.getElementById("tracklist-count").textContent = `${day.tracks.length} tracks`;
+    document.getElementById("tracklist-description").textContent = day.tracks.length
+      ? "Dig the tracks. Support the artists." : "The tracklist will be added soon.";
+    dialog.querySelector(".tracklist-footer").hidden = !day.tracks.length;
     document.getElementById("tracklist-play").href = day.url;
     artwork.hidden = !day.image;
     image.alt = day.imageAlt || `${day.title} artwork`;
     if (day.image) image.src = day.image;
     else image.removeAttribute("src");
     const fragment = document.createDocumentFragment();
+    if (!day.tracks.length) {
+      const pending = document.createElement("li");
+      pending.className = "tracklist-empty";
+      pending.textContent = "Coming soon";
+      fragment.append(pending);
+    }
     day.tracks.forEach((track, index) => {
       const item = document.createElement("li");
       const row = document.createElement(track.bandcamp ? "a" : "div");

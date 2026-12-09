@@ -31,7 +31,7 @@
       visibleDays = new Map(days.filter(day => day.date <= today && day.url).map(day => [day.date, day]));
       days.forEach(day => {
         const available = day.date <= today && day.url;
-        const hasTracklist = available && day.tracks.length && window.AdventTracklist?.supported;
+        const hasTracklist = available && window.AdventTracklist?.supported;
         const locked = day.date > today;
         const item = document.createElement("li");
         const door = document.createElement(available ? "a" : "div");
@@ -62,7 +62,7 @@
         symbol.textContent = hasTracklist ? "+" : available ? "▶" : "";
         bottom.append(label, symbol);
         door.append(top);
-        if (available && day.image) {
+        if (!locked && day.image) {
           const frame = document.createElement("div");
           frame.className = "door-artwork-frame";
           const artwork = document.createElement("img");
