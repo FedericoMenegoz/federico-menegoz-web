@@ -141,7 +141,25 @@ window.ADVENT_CONFIG = {
         { artist: "Mario Montero", title: "Red Umhlaba (Original Mix)", bandcamp: "" }
       ]
     },
-    "2026-12-10": { url: "", title: "", image: "", imageAlt: "" },
+    "2026-12-10": {
+      url: "https://on.soundcloud.com/H89BAi87MGOCTfGNRl", title: "Transmission 10",
+      image: "./images/day-10-moon-earthshine-v3.png", imageAlt: "A small realistic crescent Moon floating above a distant faint reflection, with earthshine revealing its darker Earth-facing surface",
+      tracks: [
+        { artist: "Luis M", title: "Enchanted valley (Stortebeker Remix)", bandcamp: "https://anarkickrecs.bandcamp.com/track/luis-m-enchanted-valley-stortebeker-remix" },
+        { artist: "Munstrous", title: "Trentemönster", bandcamp: "https://hypnoticinstincts.bandcamp.com/album/hi003-moonlight-makeout" },
+        { artist: "Egomorph", title: "Brain Eaters", bandcamp: "https://anarkickrecs.bandcamp.com/track/egomorph-brain-eaters" },
+        { artist: "Munstrous", title: "Monstresque", bandcamp: "https://hypnoticinstincts.bandcamp.com/album/hi003-moonlight-makeout" },
+        { artist: "Egomorph", title: "Brain Eaters", bandcamp: "https://anarkickrecs.bandcamp.com/track/egomorph-brain-eaters" },
+        { artist: "Munstrous", title: "Monstresque", bandcamp: "https://hypnoticinstincts.bandcamp.com/album/hi003-moonlight-makeout" },
+        { artist: "Sonopictorial", title: "Authentic", bandcamp: "https://spandarecords.bandcamp.com/track/authentic" },
+        { artist: "Lmx", title: "Wagyu", bandcamp: "https://anarkickrecs.bandcamp.com/track/lmx-wagyu-2" },
+        { artist: "Sonopictorial", title: "Unit", bandcamp: "https://spandarecords.bandcamp.com/track/unit" },
+        { artist: "Lmx", title: "Wagyu", bandcamp: "https://anarkickrecs.bandcamp.com/track/lmx-wagyu-2" },
+        { artist: "Sonopictorial", title: "Hybrid", bandcamp: "https://zenonrecords.bandcamp.com/track/hybrid-2" },
+        { artist: "Sonopictorial", title: "Unit", bandcamp: "https://spandarecords.bandcamp.com/track/unit" },
+        { artist: "Sonopictorial", title: "Hybrid", bandcamp: "https://zenonrecords.bandcamp.com/track/hybrid-2" }
+      ]
+    },
     "2026-12-11": { url: "", title: "", image: "", imageAlt: "" },
     "2026-12-12": { url: "", title: "", image: "", imageAlt: "" },
     "2026-12-13": { url: "", title: "", image: "", imageAlt: "" },
