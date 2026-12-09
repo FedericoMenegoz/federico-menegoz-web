@@ -119,7 +119,7 @@ window.ADVENT_CONFIG = {
       ]
     },
     "2026-12-08": {
-      url: "https://on.soundcloud.com/QZLgzxPu6DEHH9IGwA", title: "Transmission 08 — Sweaty Effe b2b TheJCiana",
+      url: "https://on.soundcloud.com/QZLgzxPu6DEHH9IGwA", title: "Transmission 08 — TheJCiana",
       image: "./images/day-08-mary-belt-massager.png", imageAlt: "A ceramic Virgin Mary in ivory and blue robes using a vintage vibrating belt massager with wooden rollers on reflective black",
       tracks: []
     },
