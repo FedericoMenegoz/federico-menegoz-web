@@ -160,7 +160,24 @@ window.ADVENT_CONFIG = {
         { artist: "Sonopictorial", title: "Hybrid", bandcamp: "https://zenonrecords.bandcamp.com/track/hybrid-2" }
       ]
     },
-    "2026-12-11": { url: "", title: "", image: "", imageAlt: "" },
+    "2026-12-11": {
+      url: "https://on.soundcloud.com/XunpiAqOcWkexMZSBx", title: "Transmission 11",
+      image: "./images/day-11-cracked-bottle-clay-garden-v2.png", imageAlt: "A small cracked glass bottle filled with tiny hand-sculpted green modelling-clay plants, ferns and moss, placed left of centre on reflective black",
+      tracks: [
+        {"artist": "Osmosis Jones", "title": "Hellraiser", "bandcamp": "https://ec2a.bandcamp.com/track/hellraiser"},
+        {"artist": "Format:B, Roy Rosenfeld", "title": "Human Dynamo (Original Mix)", "bandcamp": ""},
+        {"artist": "Osmosis Jones", "title": "Hellraiser", "bandcamp": "https://ec2a.bandcamp.com/track/hellraiser"},
+        {"artist": "Smalltown DJs", "title": "Juice  - Smalltown DJs & Proper Villains", "bandcamp": "https://smalltown-djs.bandcamp.com/track/juice-smalltown-djs-proper-villains"},
+        {"artist": "Antss", "title": "Rocca (Original Mix)", "bandcamp": "https://hottrax1.bandcamp.com/track/rocca-1"},
+        {"artist": "Nick Hoeppner", "title": "Isp", "bandcamp": "https://ostgut.bandcamp.com/track/isp"},
+        {"artist": "Arnold & Lane, Ocean Roulette", "title": "Groove (Original Mix)", "bandcamp": ""},
+        {"artist": "Jaden Thompson, Archie Hamilton", "title": "Thirsty Eyes", "bandcamp": "https://pivrecords.bandcamp.com/track/thirsty-eyes"},
+        {"artist": "Arnold & Lane, Ocean Roulette", "title": "Groove (Original Mix)", "bandcamp": ""},
+        {"artist": "Arnold & Lane", "title": "Snooooo", "bandcamp": "https://dirtybirdrecords.bandcamp.com/track/snooooo"},
+        {"artist": "Alfred Czital & Ayu", "title": "Talk To Me", "bandcamp": "https://kalaharioystercult.bandcamp.com/track/talk-to-me"},
+        {"artist": "David Grimmer", "title": "The XX - Intro (David Grimmer Remix)", "bandcamp": ""}
+      ]
+    },
     "2026-12-12": { url: "", title: "", image: "", imageAlt: "" },
     "2026-12-13": { url: "", title: "", image: "", imageAlt: "" },
     "2026-12-14": { url: "", title: "", image: "", imageAlt: "" },
