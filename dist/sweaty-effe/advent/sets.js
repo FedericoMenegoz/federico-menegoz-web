@@ -184,8 +184,37 @@ window.ADVENT_CONFIG = {
         {"artist": "DEFTR", "title": "A Glimpse", "bandcamp": "https://npmlabel.bandcamp.com/album/run-away"}
       ]
     },
-    "2026-12-13": { url: "", title: "", image: "", imageAlt: "" },
-    "2026-12-14": { url: "", title: "", image: "", imageAlt: "" },
+    "2026-12-13": {
+      url: "https://on.soundcloud.com/lSdRBFaHFMAKtWxB9A", title: "Transmission 13",
+      image: "./images/day-13-lavender-eye-floating.png", imageAlt: "A lavender eye with a hazel iris floating above its soft reflection on black",
+      tracks: [
+        { artist: "DHÆÜR", title: "No Time", bandcamp: "https://movingpressure.bandcamp.com/track/no-time" },
+        { artist: "Fresko", title: "Tragica", bandcamp: "https://hayescollective.bandcamp.com/album/hayes-mixtape-05-by-cravo" },
+        { artist: "DJ Swisherman", title: "Kie", bandcamp: "https://transitionofc.bandcamp.com/track/dj-swisherman-kie" },
+        { artist: "Jannik Aßfalg", title: "Unaware", bandcamp: "https://bcco.bandcamp.com/album/bccova05" },
+        { artist: "Lobster", title: "Silver Sally", bandcamp: "" },
+        { artist: "Adam Rajab", title: "Kudi", bandcamp: "https://adamrajab.bandcamp.com/album/dealer" },
+        { artist: "Beau Didier", title: "Take 1", bandcamp: "https://molekul.bandcamp.com/track/take-1" },
+        { artist: "Conntex", title: "A Space (Original Mix)", bandcamp: "https://binarycells.bandcamp.com/album/bcsdgtl017-selected-cells-04" },
+        { artist: "Rhyw", title: "Sharknado", bandcamp: "https://rhyw.bandcamp.com/track/sharknado" },
+        { artist: "Chlär", title: "Vital Force", bandcamp: "https://nixxx.bandcamp.com/track/vital-force" }
+      ]
+    },
+    "2026-12-14": {
+      url: "https://on.soundcloud.com/695bp8DxqARXM1f0LB", title: "Transmission 14",
+      image: "./images/day-14-ear-hoop-v3.png", imageAlt: "An ear with a thick silver hoop and one tiny bead of blood inside the ear canal on glossy black",
+      tracks: [
+        { artist: "Low End Activist", title: "Wave 03", bandcamp: "https://lowendactivist.bandcamp.com/track/wave-03" },
+        { artist: "Trois-Quarts Taxi System", title: "Rat", bandcamp: "https://typelessrecords.bandcamp.com/album/rat" },
+        { artist: "Ketch & Hertz Collision", title: "Shift", bandcamp: "https://ketchmusik.bandcamp.com/album/shadows" },
+        { artist: "Randomer", title: "Nar (Original Mix)", bandcamp: "https://hemlockrecordings.bandcamp.com/track/nar" },
+        { artist: "Jinjé", title: "Idiome feat. Yolanda Wyns", bandcamp: "https://ostgut.bandcamp.com/track/idiome-feat-yolanda-wyns" },
+        { artist: "Lucas Boston", title: "Silent Confessions", bandcamp: "https://molekul.bandcamp.com/album/at-m-05" },
+        { artist: "Murat Tuncay", title: "SHE (Danny Wabbit Remix)", bandcamp: "https://onirecordings.bandcamp.com/album/she-ep" },
+        { artist: "Sweaty Effe", title: "uncomfy_05", bandcamp: "" },
+        { artist: "ValaV", title: "Infinite Beats", bandcamp: "https://houseofspunk.bandcamp.com/album/valav-dancing-memories-ep" }
+      ]
+    },
     "2026-12-15": { url: "", title: "", image: "", imageAlt: "" },
     "2026-12-16": { url: "", title: "", image: "", imageAlt: "" },
     "2026-12-17": { url: "", title: "", image: "", imageAlt: "" },
