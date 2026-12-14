@@ -154,7 +154,7 @@ window.ADVENT_CONFIG = {
     },
     "2026-12-11": {
       url: "https://on.soundcloud.com/XunpiAqOcWkexMZSBx", title: "Transmission 11",
-      image: "./images/day-11-cracked-bottle-clay-garden-v2.png", imageAlt: "A small cracked glass bottle filled with tiny hand-sculpted green modelling-clay plants, ferns and moss, placed left of centre on reflective black",
+      image: "./images/day-11-cracked-bottle-clay-garden-v2.png", imageAlt: "A cracked glass bottle filled with tiny hand-sculpted green modelling-clay plants, ferns and moss on reflective black",
       tracks: [
         {"artist": "Osmosis Jones", "title": "Hellraiser", "bandcamp": "https://ec2a.bandcamp.com/track/hellraiser"},
         {"artist": "Format:B, Roy Rosenfeld", "title": "Human Dynamo (Original Mix)", "bandcamp": ""},

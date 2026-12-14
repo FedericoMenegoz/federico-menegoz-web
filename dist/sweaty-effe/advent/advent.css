@@ -177,6 +177,15 @@ h1 { margin: 0; font-size: clamp(24px, 4vw, 32px); line-height: 1.3; font-weight
   width: min(165.99cqw, calc((100cqh - 72px) * 2.7665));
   transform: translate(-50%, -54%);
 }
+/* Center the visible subjects, rather than the black margins of their files. */
+.door > .door-artwork-frame > .door-artwork[src$="day-11-cracked-bottle-clay-garden-v2.png"] {
+  width: min(90cqw, calc((100cqh - 72px) * 1.6));
+  transform: translate(-39%, -63%);
+}
+.door > .door-artwork-frame > .door-artwork[src$="day-12-floating-cloud.png"] {
+  width: min(95cqw, calc((100cqh - 72px) * 1.7));
+  transform: translate(-50%, -50%);
+}
 .door-with-artwork .door-bottom { justify-content: flex-end; }
 .door-top { font-size: 14px; line-height: 1.4; }
 .door-bottom { display: flex; flex-wrap: nowrap; align-items: center; justify-content: space-between; gap: 8px; margin-top: auto; font-size: 13px; line-height: 1.4; white-space: nowrap; }
