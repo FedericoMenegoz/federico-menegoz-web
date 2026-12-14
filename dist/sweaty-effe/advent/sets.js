@@ -114,8 +114,7 @@ window.ADVENT_CONFIG = {
         { artist: "Dream Sequence", title: "Gary Rave", bandcamp: "https://dreamsequence3000.bandcamp.com/track/gary-rave" },
         { artist: "Dog on Acid", title: "No Exceptions", bandcamp: "https://casualtreatment.bandcamp.com/track/no-exceptions" },
         { artist: "Aarayáh", title: "Hide", bandcamp: "https://prtlwrx.bandcamp.com/track/hide" },
-        { artist: "Antigone & AWB", title: "Lost In Translation", bandcamp: "https://maisoncloserecords.bandcamp.com/track/antigone-lost-in-translation" },
-        { artist: "Dog on Acid", title: "No Exceptions", bandcamp: "https://casualtreatment.bandcamp.com/track/no-exceptions" }
+        { artist: "Antigone & AWB", title: "Lost In Translation", bandcamp: "https://maisoncloserecords.bandcamp.com/track/antigone-lost-in-translation" }
       ]
     },
     "2026-12-08": {
@@ -131,13 +130,11 @@ window.ADVENT_CONFIG = {
         { artist: "AK1", title: "Headhunter", bandcamp: "https://molekul.bandcamp.com/track/headhunter" },
         { artist: "Chlär", title: "Internet Soulmate", bandcamp: "https://primalinstinctrec.bandcamp.com/track/internet-soulmate" },
         { artist: "ZARY", title: "Hollow Soul", bandcamp: "" },
-        { artist: "Chlär", title: "Internet Soulmate", bandcamp: "https://primalinstinctrec.bandcamp.com/track/internet-soulmate" },
         { artist: "b.mod", title: "Phone Lines (Original Mix)", bandcamp: "https://artsrecordings.bandcamp.com/track/phone-lines" },
         { artist: "Alexander Johansson & Mattias Fridell", title: "TWK", bandcamp: "https://truncate.bandcamp.com/track/twk" },
         { artist: "Ellen Allien", title: "Free Society (EA Edit 2)", bandcamp: "https://ellenallien.bandcamp.com/track/free-society-ea-edit-2" },
         { artist: "RAYO", title: "Now (Original Mix)", bandcamp: "https://prospectrec.bandcamp.com/track/rayo-ita-now-original-mix" },
         { artist: "Ken Ishii", title: "Liver Blow (SUDO Remix)", bandcamp: "https://kenishii.bandcamp.com/track/liver-blow-sudo-remix" },
-        { artist: "RAYO", title: "Now (Original Mix)", bandcamp: "https://prospectrec.bandcamp.com/track/rayo-ita-now-original-mix" },
         { artist: "Mario Montero", title: "Red Umhlaba (Original Mix)", bandcamp: "" }
       ]
     },
@@ -149,13 +146,8 @@ window.ADVENT_CONFIG = {
         { artist: "Munstrous", title: "Trentemönster", bandcamp: "https://hypnoticinstincts.bandcamp.com/album/hi003-moonlight-makeout" },
         { artist: "Egomorph", title: "Brain Eaters", bandcamp: "https://anarkickrecs.bandcamp.com/track/egomorph-brain-eaters" },
         { artist: "Munstrous", title: "Monstresque", bandcamp: "https://hypnoticinstincts.bandcamp.com/album/hi003-moonlight-makeout" },
-        { artist: "Egomorph", title: "Brain Eaters", bandcamp: "https://anarkickrecs.bandcamp.com/track/egomorph-brain-eaters" },
-        { artist: "Munstrous", title: "Monstresque", bandcamp: "https://hypnoticinstincts.bandcamp.com/album/hi003-moonlight-makeout" },
         { artist: "Sonopictorial", title: "Authentic", bandcamp: "https://spandarecords.bandcamp.com/track/authentic" },
         { artist: "Lmx", title: "Wagyu", bandcamp: "https://anarkickrecs.bandcamp.com/track/lmx-wagyu-2" },
-        { artist: "Sonopictorial", title: "Unit", bandcamp: "https://spandarecords.bandcamp.com/track/unit" },
-        { artist: "Lmx", title: "Wagyu", bandcamp: "https://anarkickrecs.bandcamp.com/track/lmx-wagyu-2" },
-        { artist: "Sonopictorial", title: "Hybrid", bandcamp: "https://zenonrecords.bandcamp.com/track/hybrid-2" },
         { artist: "Sonopictorial", title: "Unit", bandcamp: "https://spandarecords.bandcamp.com/track/unit" },
         { artist: "Sonopictorial", title: "Hybrid", bandcamp: "https://zenonrecords.bandcamp.com/track/hybrid-2" }
       ]
@@ -166,19 +158,32 @@ window.ADVENT_CONFIG = {
       tracks: [
         {"artist": "Osmosis Jones", "title": "Hellraiser", "bandcamp": "https://ec2a.bandcamp.com/track/hellraiser"},
         {"artist": "Format:B, Roy Rosenfeld", "title": "Human Dynamo (Original Mix)", "bandcamp": ""},
-        {"artist": "Osmosis Jones", "title": "Hellraiser", "bandcamp": "https://ec2a.bandcamp.com/track/hellraiser"},
         {"artist": "Smalltown DJs", "title": "Juice  - Smalltown DJs & Proper Villains", "bandcamp": "https://smalltown-djs.bandcamp.com/track/juice-smalltown-djs-proper-villains"},
         {"artist": "Antss", "title": "Rocca (Original Mix)", "bandcamp": "https://hottrax1.bandcamp.com/track/rocca-1"},
         {"artist": "Nick Hoeppner", "title": "Isp", "bandcamp": "https://ostgut.bandcamp.com/track/isp"},
         {"artist": "Arnold & Lane, Ocean Roulette", "title": "Groove (Original Mix)", "bandcamp": ""},
         {"artist": "Jaden Thompson, Archie Hamilton", "title": "Thirsty Eyes", "bandcamp": "https://pivrecords.bandcamp.com/track/thirsty-eyes"},
-        {"artist": "Arnold & Lane, Ocean Roulette", "title": "Groove (Original Mix)", "bandcamp": ""},
         {"artist": "Arnold & Lane", "title": "Snooooo", "bandcamp": "https://dirtybirdrecords.bandcamp.com/track/snooooo"},
         {"artist": "Alfred Czital & Ayu", "title": "Talk To Me", "bandcamp": "https://kalaharioystercult.bandcamp.com/track/talk-to-me"},
         {"artist": "David Grimmer", "title": "The XX - Intro (David Grimmer Remix)", "bandcamp": ""}
       ]
     },
-    "2026-12-12": { url: "", title: "", image: "", imageAlt: "" },
+    "2026-12-12": {
+      url: "https://on.soundcloud.com/2zmZmBcW6UvcOhU1fg", title: "Transmission 12",
+      image: "./images/day-12-floating-cloud.png", imageAlt: "A realistic white cumulus cloud floating at the centre of a pure black background",
+      tracks: [
+        {"artist": "Pariah", "title": "Caterpillar", "bandcamp": "https://pariahuk.bandcamp.com/track/caterpillar"},
+        {"artist": "frankydrama", "title": "And One", "bandcamp": "https://frankydrama.bandcamp.com/track/and-one"},
+        {"artist": "Leo Pol", "title": "All I Got In Me", "bandcamp": "https://iile.bandcamp.com/track/all-i-got-in-me"},
+        {"artist": "Phase Fatale & P.E.A.R.L.", "title": "Broken Nail", "bandcamp": "https://biterecords.bandcamp.com/track/broken-nail"},
+        {"artist": "KiNK", "title": "Pocket Piano", "bandcamp": "https://kink-sofia.bandcamp.com/track/pocket-piano"},
+        {"artist": "Quelza", "title": "Afternoon Calcium", "bandcamp": "https://ostgut.bandcamp.com/track/afternoon-calcium"},
+        {"artist": "Oliver Way", "title": "The Fabulous Mr. Baker", "bandcamp": "https://epmmusic.bandcamp.com/track/the-fabulous-mr-baker"},
+        {"artist": "Di.Capa", "title": "Lyden Av Indre", "bandcamp": "https://koslif.bandcamp.com/track/lyden-av-indre"},
+        {"artist": "Dj Alex M", "title": "Automize Reality (Original Mix)", "bandcamp": ""},
+        {"artist": "DEFTR", "title": "A Glimpse", "bandcamp": "https://npmlabel.bandcamp.com/album/run-away"}
+      ]
+    },
     "2026-12-13": { url: "", title: "", image: "", imageAlt: "" },
     "2026-12-14": { url: "", title: "", image: "", imageAlt: "" },
     "2026-12-15": { url: "", title: "", image: "", imageAlt: "" },
