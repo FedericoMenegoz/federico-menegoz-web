@@ -215,7 +215,21 @@ window.ADVENT_CONFIG = {
         { artist: "ValaV", title: "Infinite Beats", bandcamp: "https://houseofspunk.bandcamp.com/album/valav-dancing-memories-ep" }
       ]
     },
-    "2026-12-15": { url: "", title: "", image: "", imageAlt: "" },
+    "2026-12-15": {
+      url: "https://on.soundcloud.com/HhK5ixx3DNXqx2AVdk", title: "Transmission 15",
+      image: "./images/day-15-stink-bug.png", imageAlt: "A crushed green stink bug with a cracked shell on glossy black",
+      tracks: [
+        { artist: "JoeFarr", title: "In Focus", bandcamp: "https://leisuresystem.bandcamp.com/track/in-focus" },
+        { artist: "Klein Zage", title: "Womanhood (Dark Mix)", bandcamp: "https://orphanrecordsradio.bandcamp.com/album/or-va1" },
+        { artist: "Verraco", title: "How is this even possible?", bandcamp: "https://verraco.bandcamp.com/track/how-is-this-even-possible" },
+        { artist: "Mikrotakt", title: "Dystopian Future (Original Mix)", bandcamp: "https://boisha.bandcamp.com/track/dystopian-future" },
+        { artist: "Sol Caballero", title: "Flow Killer", bandcamp: "https://maisoncloserecords.bandcamp.com/track/sol-caballero-flow-killer" },
+        { artist: "MAURER", title: "What Time Left", bandcamp: "" },
+        { artist: "DJ Smithee & T_st", title: "Daroshki", bandcamp: "https://loopdevilleevn.bandcamp.com/album/ldv01" },
+        { artist: "Regent", title: "Encoder", bandcamp: "https://mutual-rytm.bandcamp.com/track/encoder" },
+        { artist: "Sweaty Effe", title: "bolle", bandcamp: "" }
+      ]
+    },
     "2026-12-16": { url: "", title: "", image: "", imageAlt: "" },
     "2026-12-17": { url: "", title: "", image: "", imageAlt: "" },
     "2026-12-18": { url: "", title: "", image: "", imageAlt: "" },
