@@ -216,6 +216,10 @@ h1 { margin: 0; font-size: clamp(24px, 4vw, 32px); line-height: 1.3; font-weight
   width: min(105cqw, calc((100cqh - 84px) * 1.95));
   transform: translate(-50%, -53%);
 }
+.door-artwork[src$="day-17-black-satin-v2.png"],
+.door > .door-artwork-frame > .door-artwork[src$="day-17-black-satin-v2.png"] {
+  inset: 0; width: 100%; height: 100%; object-fit: cover; transform: none;
+}
 .door-with-artwork .door-bottom { justify-content: flex-end; }
 .door-top { font-size: 14px; line-height: 1.4; }
 .door-bottom { display: flex; flex-wrap: nowrap; align-items: center; justify-content: space-between; gap: 8px; margin-top: auto; font-size: 13px; line-height: 1.4; white-space: nowrap; }

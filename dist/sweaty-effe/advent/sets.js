@@ -246,7 +246,7 @@ window.ADVENT_CONFIG = {
         { artist: "Marlon Hoffstadt", title: "Stomp Your Feet", bandcamp: "" }
       ]
     },
-    "2026-12-17": { url: "", title: "", image: "", imageAlt: "" },
+    "2026-12-17": { url: "", title: "", image: "./images/day-17-black-satin-v2.png", imageAlt: "Soft folds of black satin fill the entire frame" },
     "2026-12-18": { url: "", title: "", image: "", imageAlt: "" },
     "2026-12-19": { url: "", title: "", image: "", imageAlt: "" },
     "2026-12-20": { url: "", title: "", image: "", imageAlt: "" },
