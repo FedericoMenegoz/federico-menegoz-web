@@ -230,7 +230,22 @@ window.ADVENT_CONFIG = {
         { artist: "Sweaty Effe", title: "bolle", bandcamp: "" }
       ]
     },
-    "2026-12-16": { url: "", title: "", image: "", imageAlt: "" },
+    "2026-12-16": {
+      url: "https://on.soundcloud.com/c6Evq4XfUrA2va1A2I", title: "Transmission 16",
+      image: "./images/day-16-pink-marble-motorcycle.png", imageAlt: "A vintage motorcycle carved from polished pink marble on reflective black",
+      tracks: [
+        { artist: "Shawn Cartier", title: "IN2 UR CORTEX", bandcamp: "" },
+        { artist: "Morelia", title: "Tunnelvision", bandcamp: "https://ravealert.bandcamp.com/track/tunnelvision" },
+        { artist: "Maara & Amor Satyr", title: "Off the Wagon", bandcamp: "https://wajang.bandcamp.com/album/spiritual-ambush" },
+        { artist: "Funk Tribu", title: "ICE", bandcamp: "https://funktribu.bandcamp.com/track/ice" },
+        { artist: "DJ HEARTSTRING", title: "In Your Arms", bandcamp: "https://djheartstring.bandcamp.com/track/in-your-arms" },
+        { artist: "Blaame", title: "Dash It (Original Mix)", bandcamp: "" },
+        { artist: "Bad Boombox", title: "in berlin we milly rock", bandcamp: "https://badboombox.bandcamp.com/track/in-berlin-we-milly-rock" },
+        { artist: "JKS", title: "The Tribe", bandcamp: "https://bcco.bandcamp.com/track/the-tribe-2" },
+        { artist: "Alt8", title: "Body Beat", bandcamp: "" },
+        { artist: "Marlon Hoffstadt", title: "Stomp Your Feet", bandcamp: "" }
+      ]
+    },
     "2026-12-17": { url: "", title: "", image: "", imageAlt: "" },
     "2026-12-18": { url: "", title: "", image: "", imageAlt: "" },
     "2026-12-19": { url: "", title: "", image: "", imageAlt: "" },
