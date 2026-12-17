@@ -246,7 +246,22 @@ window.ADVENT_CONFIG = {
         { artist: "Marlon Hoffstadt", title: "Stomp Your Feet", bandcamp: "" }
       ]
     },
-    "2026-12-17": { url: "", title: "", image: "./images/day-17-black-satin-v2.png", imageAlt: "Soft folds of black satin fill the entire frame" },
+    "2026-12-17": {
+      url: "https://on.soundcloud.com/9jJmEZkMqbdzN1gt3E", title: "Transmission 17",
+      image: "./images/day-17-black-satin-v2.png", imageAlt: "Soft folds of black satin fill the entire frame",
+      tracks: [
+        { artist: "Adam Swim", title: "Learn To Forget (Fardust Remix)", bandcamp: "https://cascaderecords.bandcamp.com/track/learn-to-forget-fardust-remix" },
+        { artist: "Danny McLove", title: "AI No Corrida (Quincy Jones)", bandcamp: "" },
+        { artist: "Delay Grounds", title: "Rock Pooling", bandcamp: "https://delaygrounds.bandcamp.com/track/rock-pooling" },
+        { artist: "Leo Pol", title: "Bamster", bandcamp: "https://iile.bandcamp.com/track/bamster" },
+        { artist: "Pangaea", title: "Installation", bandcamp: "https://pangaeauk.bandcamp.com/track/installation" },
+        { artist: "Miss Kittin & The Hacker", title: "Frank Sinatra 2001", bandcamp: "" },
+        { artist: "Huggotron", title: "Superboy (Original Mix)", bandcamp: "" },
+        { artist: "Shaded", title: "Naughty Mofo", bandcamp: "https://shaded-offical.bandcamp.com/album/naughty-mofo" },
+        { artist: "Murat Tuncay", title: "SHE (Answer Code Request Remix)", bandcamp: "https://onirecordings.bandcamp.com/track/she-answer-code-request-remix" },
+        { artist: "Ben Hemsley", title: "I Feel Love (Original Mix)", bandcamp: "" }
+      ]
+    },
     "2026-12-18": { url: "", title: "", image: "", imageAlt: "" },
     "2026-12-19": { url: "", title: "", image: "", imageAlt: "" },
     "2026-12-20": { url: "", title: "", image: "", imageAlt: "" },
