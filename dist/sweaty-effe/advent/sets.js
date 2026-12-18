@@ -262,7 +262,23 @@ window.ADVENT_CONFIG = {
         { artist: "Ben Hemsley", title: "I Feel Love (Original Mix)", bandcamp: "" }
       ]
     },
-    "2026-12-18": { url: "", title: "", image: "", imageAlt: "" },
+    "2026-12-18": {
+      url: "https://on.soundcloud.com/5tPPO24OXjHD07kb7c", title: "Transmission 18",
+      image: "./images/day-18-steak-slides-v2.png", imageAlt: "A thin miniature raw steak holding two clear microscope slides slightly apart against black",
+      tracks: [
+        { artist: "Eman", title: "Shepha", bandcamp: "https://skeleven.bandcamp.com/album/kapara" },
+        { artist: "Gannein", title: "Wukka (Original Mix)", bandcamp: "https://binarycells.bandcamp.com/album/bcsdgtl017-selected-cells-04" },
+        { artist: "AgainstMe", title: "Vibe With This", bandcamp: "https://hayescollective.bandcamp.com/album/hayes-mixtape-05-by-cravo" },
+        { artist: "Cravo", title: "Lambada", bandcamp: "https://hayescollective.bandcamp.com/album/hayes-mixtape-05-by-cravo" },
+        { artist: "The Hacktivist", title: "Reticent", bandcamp: "https://beasoneimprint.bandcamp.com/album/drah-groove" },
+        { artist: "Rare Mamba", title: "Rapid Rinse", bandcamp: "https://molekul.bandcamp.com/album/at-m-05" },
+        { artist: "bw", title: "Q", bandcamp: "https://floatrecords.bandcamp.com/track/q" },
+        { artist: "Patrick Bolton", title: "Prognosis (Damien Schneider Remix)", bandcamp: "https://onnset.bandcamp.com/album/onnst006-patrick-botlon-prognosis-ep" },
+        { artist: "Alberto Tolo", title: "Older", bandcamp: "https://albertotololive.bandcamp.com/album/sleepwalker-ep" },
+        { artist: "Hanubis", title: "Full Moon", bandcamp: "https://planetrhythm.bandcamp.com/album/full-moon-ep" },
+        { artist: "Anika Kunst", title: "Brain Wreck", bandcamp: "https://rodhad.bandcamp.com/album/r-dh-d-presents-solara-melfera-wsnwgbtz011" }
+      ]
+    },
     "2026-12-19": { url: "", title: "", image: "", imageAlt: "" },
     "2026-12-20": { url: "", title: "", image: "", imageAlt: "" },
     "2026-12-21": { url: "", title: "", image: "", imageAlt: "" },
