@@ -279,7 +279,24 @@ window.ADVENT_CONFIG = {
         { artist: "Anika Kunst", title: "Brain Wreck", bandcamp: "https://rodhad.bandcamp.com/album/r-dh-d-presents-solara-melfera-wsnwgbtz011" }
       ]
     },
-    "2026-12-19": { url: "", title: "", image: "", imageAlt: "" },
+    "2026-12-19": {
+      url: "https://on.soundcloud.com/uroHQLapbTCa5SBuIS", title: "Transmission 19",
+      image: "./images/day-19-curved-print.png", imageAlt: "A wind-curled red print of a DJ among planets and stars",
+      tracks: [
+        { artist: "DisX3", title: "Oscillating Matter", bandcamp: "https://mord.bandcamp.com/album/resonance-studies-ep" },
+        { artist: "Cristofeu", title: "Hit", bandcamp: "https://discotecarecords.bandcamp.com/track/hit" },
+        { artist: "Ketch & Hertz Collision", title: "Shadows", bandcamp: "https://ketchmusik.bandcamp.com/album/shadows" },
+        { artist: "DisX3", title: "Binary Structures", bandcamp: "https://mord.bandcamp.com/album/resonance-studies-ep" },
+        { artist: "Arnaud Le Texier", title: "Mormule (Original Mix)", bandcamp: "https://beasoneimprint.bandcamp.com/album/bcsdgtl017-selected-cells-04" },
+        { artist: "A.Static", title: "Atlas", bandcamp: "https://beasoneimprint.bandcamp.com/album/prozac" },
+        { artist: "Conntex", title: "Jacana", bandcamp: "https://maloer-records.bandcamp.com/album/silent-desire-ep-mlrtrx024" },
+        { artist: "Pierce", title: "Vairoc", bandcamp: "https://rodhad.bandcamp.com/album/r-dh-d-presents-solara-melfera-wsnwgbtz011" },
+        { artist: "Conntex", title: "Jacana", bandcamp: "https://maloer-records.bandcamp.com/album/silent-desire-ep-mlrtrx024" },
+        { artist: "Metapattern", title: "Street Sweeper", bandcamp: "https://hayescollective.bandcamp.com/album/hayes-mixtape-05-by-cravo" },
+        { artist: "Pierce", title: "Vairoc", bandcamp: "https://rodhad.bandcamp.com/album/r-dh-d-presents-solara-melfera-wsnwgbtz011" },
+        { artist: "Eman", title: "Midnight Bath", bandcamp: "https://skeleven.bandcamp.com/album/kapara" }
+      ]
+    },
     "2026-12-20": { url: "", title: "", image: "", imageAlt: "" },
     "2026-12-21": { url: "", title: "", image: "", imageAlt: "" },
     "2026-12-22": { url: "", title: "", image: "", imageAlt: "" },
