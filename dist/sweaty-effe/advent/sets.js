@@ -297,8 +297,41 @@ window.ADVENT_CONFIG = {
         { artist: "Eman", title: "Midnight Bath", bandcamp: "https://skeleven.bandcamp.com/album/kapara" }
       ]
     },
-    "2026-12-20": { url: "", title: "", image: "", imageAlt: "" },
-    "2026-12-21": { url: "", title: "", image: "", imageAlt: "" },
+    "2026-12-20": {
+      url: "https://on.soundcloud.com/gKmhBin8EADiS63gmm", title: "Transmission 20",
+      image: "./images/day-20-box-lamp-v2.png", imageAlt: "A glowing Edison bulb in a black-lined orange and yellow box with neon edges and a red lid reflected on glossy black",
+      tracks: [
+        { artist: "Judy", title: "Paprika" },
+        { artist: "Ma Haiping", title: "Light Flare [MOLST01D]", bandcamp: "https://moleculartechno.bandcamp.com/track/light-flare-molst01d" },
+        { artist: "Mabel", title: "Wolf Bat", bandcamp: "https://nehzarecords.bandcamp.com/album/hybrid" },
+        { artist: "Marcal", title: "The Elk In The Woods", bandcamp: "https://spaziodisponibile.bandcamp.com/track/the-elk-in-the-woods" },
+        { artist: "Mabel", title: "Wolf Bat", bandcamp: "https://nehzarecords.bandcamp.com/album/hybrid" },
+        { artist: "Phara", title: "The Andromeda Manoeuvre", bandcamp: "https://soma-records.bandcamp.com/track/the-andromeda-manoeuvre" },
+        { artist: "Rhythme", title: "Vortex", bandcamp: "https://overbalance.bandcamp.com/album/viii" },
+        { artist: "Slam", title: "Lost Pattern", bandcamp: "https://slam-djs.bandcamp.com/track/lost-pattern" },
+        { artist: "Tymotica", title: "Sleep Mechanism", bandcamp: "https://tymotica.bandcamp.com/album/neural-dynamics" },
+        { artist: "Unknown artist", title: "Whispers" },
+        { artist: "Alberto Tolo", title: "Born To See", bandcamp: "https://albertotololive.bandcamp.com/album/sleepwalker-ep" },
+        { artist: "Unknown artist", title: "Whispers" },
+        { artist: "Faulter", title: "Perspectives", bandcamp: "https://faulteruk.bandcamp.com/album/obstinacy" }
+      ]
+    },
+    "2026-12-21": {
+      url: "https://on.soundcloud.com/Y2RpvHNK2GdEt3rDo4", title: "Transmission 21",
+      image: "./images/day-21-floating-walnut.png", imageAlt: "A golden walnut-coloured brain nestled in half a walnut shell, floating above its reflection on black glass",
+      tracks: [
+        { artist: "Bjarki", title: "pano party (dressless)" },
+        { artist: "burden", title: "perpetual-dub", bandcamp: "https://burdenbandcamp.bandcamp.com/track/perpetual-dub-original-mix" },
+        { artist: "Gockel", title: "Jawbreaker (Original Mix)", bandcamp: "https://binarycells.bandcamp.com/album/bcsdgtl017-selected-cells-04" },
+        { artist: "jorvv", title: "Lost in Perception" },
+        { artist: "Conntex", title: "Kokopelli", bandcamp: "https://conntex.bandcamp.com/album/cnntx002" },
+        { artist: "baugruppe90", title: "Torx", bandcamp: "https://molekul.bandcamp.com/track/torx" },
+        { artist: "jorvv", title: "Ataraxia" },
+        { artist: "baugruppe90", title: "Torx", bandcamp: "https://molekul.bandcamp.com/track/torx" },
+        { artist: "GCOD, 13enkei", title: "Strawberry Ice", bandcamp: "https://zimarecords.bandcamp.com/album/gcod-return-of-the-groove-zima001" },
+        { artist: "Plug.in", title: "Chau Jacaranda", bandcamp: "https://fastadanzarecords.bandcamp.com/track/chau-jacaranda" }
+      ]
+    },
     "2026-12-22": { url: "", title: "", image: "", imageAlt: "" },
     "2026-12-23": { url: "", title: "", image: "", imageAlt: "" },
     "2026-12-24": { url: "", title: "", image: "", imageAlt: "" }
