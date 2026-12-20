@@ -36,9 +36,12 @@
     while (date <= end) {
       const key = date.toISOString().slice(0, 10);
       const set = config.sets[key];
+      const illustrator = set?.illustrationInstagram || "";
       result.push({
         date: key, number: result.length + 1,
         label: date.toLocaleDateString("en-GB", { day: "2-digit", month: "short", timeZone: "UTC" }),
+        illustration: /^[a-z0-9._]{1,30}$/i.test(illustrator)
+          ? { handle: `@${illustrator}`, url: `https://www.instagram.com/${illustrator}/` } : null,
         image: set?.image?.trim() || "", imageAlt: set?.imageAlt?.trim() || "",
         url: soundcloudURL(set?.url), title: set?.title?.trim() || `Transmission ${String(result.length + 1).padStart(2, "0")}`,
         tracks: Array.isArray(set?.tracks) ? set.tracks

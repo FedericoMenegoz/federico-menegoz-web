@@ -81,6 +81,17 @@
         }
         door.append(bottom);
         item.append(door);
+        if (!locked && day.illustration) {
+          const credit = document.createElement("a");
+          credit.className = "door-credit";
+          credit.href = day.illustration.url;
+          credit.target = "_blank";
+          credit.rel = "noopener noreferrer";
+          credit.title = `Illustration by ${day.illustration.handle} on Instagram`;
+          credit.setAttribute("aria-label", credit.title);
+          credit.textContent = "✎";
+          item.append(credit);
+        }
         fragment.append(item);
       });
       grid.replaceChildren(fragment);

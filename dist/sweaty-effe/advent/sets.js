@@ -281,6 +281,7 @@ window.ADVENT_CONFIG = {
     },
     "2026-12-19": {
       url: "https://on.soundcloud.com/uroHQLapbTCa5SBuIS", title: "Transmission 19",
+      illustrationInstagram: "giuma.visualdesign",
       image: "./images/day-19-curved-print.png", imageAlt: "A wind-curled red print of a DJ among planets and stars",
       tracks: [
         { artist: "DisX3", title: "Oscillating Matter", bandcamp: "https://mord.bandcamp.com/album/resonance-studies-ep" },
@@ -341,6 +342,6 @@ window.ADVENT_CONFIG = {
 // Open calendars poll this file. Keep their artwork rules in sync with new images.
 (() => {
   const style = window.document?.querySelector('link[rel="stylesheet"][href^="./advent.css"]');
-  const href = "./advent.css?v=20261221-3";
+  const href = "./advent.css?v=20261221-7";
   if (style && style.getAttribute("href") !== href) style.setAttribute("href", href);
 })();

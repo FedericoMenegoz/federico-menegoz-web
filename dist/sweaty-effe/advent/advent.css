@@ -75,16 +75,22 @@ h1 { margin: 0; font-size: clamp(24px, 4vw, 32px); line-height: 1.3; font-weight
 .calendar-heading { display: flex; flex-shrink: 0; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 12px; margin-bottom: 14px; }
 .calendar-heading h2, .calendar-heading p { margin: 0; color: var(--muted); font-size: 13px; font-weight: 400; }
 .calendar-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; margin: 0; padding: 1px; list-style: none; background: transparent; }
-.calendar-grid li { min-width: 0; container-type: inline-size; }
+.calendar-grid li { position: relative; min-width: 0; container-type: inline-size; }
+.door-credit { position: absolute; top: 7px; right: 6px; display: grid; place-items: center; width: 32px; height: 32px; color: var(--accent); font-size: 19px; line-height: 1; text-decoration: none; border-radius: 50%; }
+.door-credit:hover, .door-credit:focus-visible { background: #222; }
+@container (max-width: 104px) {
+  .door-credit { right: 1px; width: 24px; }
+  .door-with-artwork:has(+ .door-credit) { padding-left: 8px; }
+}
 .door { display: flex; flex-direction: column; position: relative; width: 100%; height: 100%; aspect-ratio: 1; min-height: 114px; min-height: max(114px, 16dvh); padding: 14px 16px; border-radius: 10px; overflow: hidden; background: var(--background); color: var(--muted); text-decoration: none; }
 .door-with-artwork { background: #000; }
 .door-artwork-frame { position: relative; overflow: hidden; width: 100%; aspect-ratio: 1.2; margin-block: 12px; flex-shrink: 0; border-radius: 10px; background: #000; }
 .door > .door-artwork-frame { position: absolute; inset: 0; height: 100%; margin: 0; aspect-ratio: auto; border-radius: inherit; container-type: size; }
 .door-with-artwork .door-top, .door-with-artwork .door-bottom { position: relative; z-index: 1; text-shadow: 0 1px 6px #000, 0 0 12px #000; }
 .door[data-today="true"] > .door-artwork-frame { border-top: 2px solid var(--accent); }
-.door-artwork { position: absolute; left: -14%; bottom: -20%; width: 220%; max-width: none; height: auto; pointer-events: none; }
-.door-artwork[src$="day-02-earrings.png"] { width: 275%; left: -19%; bottom: -38%; }
-.door-artwork[src$="day-03-marble-cat-v2.png"] { width: 150%; left: -4%; bottom: -25%; }
+.door-artwork { position: absolute; left: 50%; top: 50%; transform: translate(-27%, -76%); width: 220%; max-width: none; height: auto; pointer-events: none; }
+.door-artwork[src$="day-02-earrings.png"] { width: 275%; transform: translate(-24%, -76%); }
+.door-artwork[src$="day-03-marble-cat-v2.png"] { width: 150%; transform: translate(-36%, -59%); }
 /* Center the objects in the space between the date and controls. The black
    artwork background still fills the card; modal thumbnails keep their crop. */
 .door > .door-artwork-frame > .door-artwork {
@@ -105,8 +111,7 @@ h1 { margin: 0; font-size: clamp(24px, 4vw, 32px); line-height: 1.3; font-weight
 /* Match day 4 to the centered object scale of the other calendar artworks. */
 .door-artwork[src$="day-04-black-nails-hand.png"] {
   width: 150%;
-  left: -25%;
-  bottom: -22%;
+  transform: translate(-50%, -60%);
 }
 .door > .door-artwork-frame > .door-artwork[src$="day-04-black-nails-hand.png"] {
   width: min(130cqw, calc((100cqh - 84px) * 1.7));
@@ -116,14 +121,14 @@ h1 { margin: 0; font-size: clamp(24px, 4vw, 32px); line-height: 1.3; font-weight
   transform: translate(-50%, -60%);
 }
 /* Align the compact ember cluster with the other calendar objects. */
+.door-artwork[src$="day-05-embers.png"] { width: 202%; transform: translate(-29%, -74%); }
 .door > .door-artwork-frame > .door-artwork[src$="day-05-embers.png"] {
   transform: translate(-29%, -74%);
 }
 /* Keep the low, wide Panda centered at the same object scale as the series. */
 .door-artwork[src$="day-06-red-fiat-panda.png"] {
   width: 150%;
-  left: -24%;
-  bottom: -10%;
+  transform: translate(-49%, -67%);
 }
 .door > .door-artwork-frame > .door-artwork[src$="day-06-red-fiat-panda.png"] {
   width: min(130cqw, calc((100cqh - 84px) * 2.5));
@@ -145,7 +150,7 @@ h1 { margin: 0; font-size: clamp(24px, 4vw, 32px); line-height: 1.3; font-weight
   transform: translate(-49.5%, -55%);
 }
 .door-artwork[src$="day-08-mary-belt-massager.png"] {
-  width: 90%;
+  width: 80%;
   left: 50%;
   top: 50%;
   bottom: auto;
@@ -178,10 +183,12 @@ h1 { margin: 0; font-size: clamp(24px, 4vw, 32px); line-height: 1.3; font-weight
   transform: translate(-50%, -54%);
 }
 /* Center the visible subjects, rather than the black margins of their files. */
+.door-artwork[src$="day-11-cracked-bottle-clay-garden-v2.png"] { width: 90%; transform: translate(-39%, -63%); }
 .door > .door-artwork-frame > .door-artwork[src$="day-11-cracked-bottle-clay-garden-v2.png"] {
   width: min(90cqw, calc((100cqh - 72px) * 1.6));
   transform: translate(-39%, -63%);
 }
+.door-artwork[src$="day-12-floating-cloud.png"] { width: 95%; transform: translate(-50%, -50%); }
 .door > .door-artwork-frame > .door-artwork[src$="day-12-floating-cloud.png"] {
   width: min(95cqw, calc((100cqh - 72px) * 1.7));
   transform: translate(-50%, -50%);
@@ -299,7 +306,25 @@ h1 { margin: 0; font-size: clamp(24px, 4vw, 32px); line-height: 1.3; font-weight
   overflow: hidden;
 }
 .tracklist-header { display: flex; flex-shrink: 0; align-items: flex-start; justify-content: space-between; gap: 16px; padding: 26px 26px 0; }
-.tracklist-artwork { flex: 0 0 96px; width: 96px; height: 80px; margin: 0; }
+/* Only the preview grows, so the tracklist keeps its scroll position. */
+.tracklist-artwork {
+  position: relative; z-index: 1; flex: 0 0 96px; width: 96px; height: 80px;
+  margin: 0; padding: 0; border: 0; border-radius: 10px; background: transparent;
+  touch-action: manipulation;
+}
+.tracklist-artwork .door-artwork-frame {
+  position: absolute; inset: 0; height: 100%; margin: 0; transform-origin: top left;
+  transition: transform 420ms cubic-bezier(.22, 1, .36, 1), box-shadow 320ms ease;
+}
+.tracklist-artwork[data-water] { cursor: none; }
+.tracklist-water { position: absolute; pointer-events: none; }
+.tracklist-artwork[aria-expanded="true"] .door-artwork-frame {
+  transform: scale(var(--artwork-scale));
+  box-shadow: 0 3px 12px #0009;
+  transition-duration: 650ms, 420ms;
+}
+.tracklist-artwork[aria-expanded="false"] .door-artwork-frame { pointer-events: none; }
+
 .tracklist-heading { flex: 1; min-width: 0; align-self: center; overflow-wrap: anywhere; }
 .tracklist-eyebrow { margin: 0 0 10px; color: var(--muted); font-size: 12px; line-height: 1.5; }
 .tracklist-header h2 { margin: 0; font-size: clamp(22px, 4vw, 28px); font-weight: 400; letter-spacing: -.04em; line-height: 1.3; }
@@ -308,6 +333,9 @@ h1 { margin: 0; font-size: clamp(24px, 4vw, 32px); line-height: 1.3; font-weight
 .tracklist-close:hover { color: var(--foreground); background: #222; }
 .tracklist-intro { flex-shrink: 0; padding: 12px 26px 18px; }
 .tracklist-intro p { margin: 0 0 14px; color: var(--muted); font-size: 12px; line-height: 1.7; }
+#illustration-credit { margin-bottom: 4px; }
+#illustration-credit a { display: inline-block; color: var(--accent); line-height: 2; text-decoration-color: transparent; }
+#illustration-credit a:hover, #illustration-credit a:focus-visible { text-decoration-color: currentColor; }
 .tracklist-play { display: inline-flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 44px; padding: 10px 14px; border: 1px solid var(--accent); border-radius: 5px; color: var(--accent); font-size: 13px; text-decoration: none; transition: background 180ms ease, color 180ms ease; }
 .tracklist-play:hover { background: var(--accent); color: var(--background); }
 .tracklist-scroll { min-height: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: #444 transparent; scroll-padding-block: 8px; border-top: 1px solid var(--border); }

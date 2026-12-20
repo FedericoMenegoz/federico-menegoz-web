@@ -10,11 +10,11 @@
     <meta property="og:type" content="website">
     <title>Techno Advent — Sweaty Effe</title>
     <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="./advent.css?v=20261221-3">
-    <script src="./sets.js?v=20261221-3" defer></script>
-    <script src="./calendar.js" defer></script>
-    <script src="./tracklist.js" defer></script>
-    <script src="./advent.js?v=20261203" defer></script>
+    <link rel="stylesheet" href="./advent.css?v=20261221-7">
+    <script src="./sets.js?v=20261221-7" defer></script>
+    <script src="./calendar.js?v=20261221-5" defer></script>
+    <script src="./tracklist.js?v=20261221-10" defer></script>
+    <script src="./advent.js?v=20261221-5" defer></script>
     <script src="./snow.js" defer></script>
     <script src="./header-scene.js" defer></script>
   </head>
@@ -96,9 +96,11 @@
       <div class="tracklist-backdrop" aria-hidden="true"></div>
       <section class="tracklist-panel">
         <header class="tracklist-header">
-          <div id="tracklist-artwork" class="tracklist-artwork door-artwork-frame" hidden>
-            <img id="tracklist-image" class="door-artwork" alt="" decoding="async">
-          </div>
+          <button id="tracklist-artwork" class="tracklist-artwork" type="button" aria-expanded="false" aria-label="Enlarge artwork" hidden>
+            <span class="door-artwork-frame">
+              <img id="tracklist-image" class="door-artwork" alt="" decoding="async">
+            </span>
+          </button>
           <div class="tracklist-heading">
             <p id="tracklist-date" class="tracklist-eyebrow"></p>
             <h2 id="tracklist-title" tabindex="-1" autofocus></h2>
@@ -106,6 +108,7 @@
           <button id="tracklist-close" class="tracklist-close" type="button" aria-label="Close tracklist">×</button>
         </header>
         <div class="tracklist-intro">
+          <p id="illustration-credit" hidden>Illustration by <a target="_blank" rel="noopener noreferrer"></a></p>
           <p id="tracklist-description">Dig the tracks. Support the artists.</p>
           <a id="tracklist-play" class="tracklist-play" target="_blank" rel="noopener noreferrer">Listen on SoundCloud <span aria-hidden="true">↗</span></a>
         </div>
