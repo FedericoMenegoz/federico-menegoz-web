@@ -95,6 +95,7 @@
         fragment.append(item);
       });
       grid.replaceChildren(fragment);
+      window.AdventFilters?.update(released);
       renderedDate = today;
       renderedConfig = revision;
       document.getElementById("calendar-error").hidden = true;

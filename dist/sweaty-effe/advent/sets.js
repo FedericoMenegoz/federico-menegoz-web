@@ -8,6 +8,7 @@ window.ADVENT_CONFIG = {
   timeZone: "Europe/Rome",
   sets: {
     "2026-12-01": {
+      tags: ["Hardgroove", "Groovy", "Driving", "Euphoric"],
       url: "https://on.soundcloud.com/fPo7c92HyuIy5wChZ9", title: "Transmission 01",
       image: "./images/day-01-crystal-rings.png", imageAlt: "Two silver rings with rough rock crystals on glossy black",
       tracks: [
@@ -24,6 +25,7 @@ window.ADVENT_CONFIG = {
       ]
     },
     "2026-12-02": {
+      tags: ["Raw Techno", "Dark", "Driving"],
       url: "https://on.soundcloud.com/5xxP1VgvHOnhbCalrb", title: "Transmission 02",
       image: "./images/day-02-earrings.png", imageAlt: "Two miniature toilet-paper earrings in the lower-left corner on black",
       tracks: [
@@ -40,6 +42,7 @@ window.ADVENT_CONFIG = {
       ]
     },
     "2026-12-03": {
+      tags: ["Electronica", "Bass / Breaks", "Dreamy", "Weird"],
       url: "https://on.soundcloud.com/cpTP0MemSeGPJdwDtA", title: "Transmission 03",
       image: "./images/day-03-marble-cat-v2.png", imageAlt: "White marble beckoning cat on a glossy black background",
       tracks: [
@@ -57,6 +60,7 @@ window.ADVENT_CONFIG = {
       ]
     },
     "2026-12-04": {
+      tags: ["Hardgroove", "Raw Techno", "Groovy", "Driving"],
       url: "https://on.soundcloud.com/vqQ3FUyvAOJYqlnMHx", title: "Transmission 04",
       image: "./images/day-04-black-nails-hand.png", imageAlt: "A hand with glossy black nail polish pointing down to the right on reflective black",
       tracks: [
@@ -73,6 +77,7 @@ window.ADVENT_CONFIG = {
       ]
     },
     "2026-12-05": {
+      tags: ["House", "Electronica", "Bass / Breaks", "Dreamy"],
       url: "https://soundcloud.com/sweaty-effe/f-5/s-z7UC05PgoXk", title: "Transmission 05",
       image: "./images/day-05-embers.png", imageAlt: "A small cluster of glowing wood embers covered in white ash on reflective black",
       tracks: [
@@ -87,6 +92,7 @@ window.ADVENT_CONFIG = {
       ]
     },
     "2026-12-06": {
+      tags: ["Hardgroove", "Groovy", "Driving"],
       url: "https://on.soundcloud.com/JcsDMBqnu94A6FLvkK", title: "Transmission 06",
       image: "./images/day-06-red-fiat-panda.png", imageAlt: "A classic red first-generation Fiat Panda in three-quarter view on reflective black",
       tracks: [
@@ -103,6 +109,7 @@ window.ADVENT_CONFIG = {
       ]
     },
     "2026-12-07": {
+      tags: ["House", "Electronica", "Bass / Breaks", "Groovy", "Weird"],
       url: "https://on.soundcloud.com/25zaC6ryMG7EtXsack", title: "Transmission 07",
       image: "./images/day-07-floating-cherub-v2.png", imageAlt: "A tiny plump curly-haired cherub with white feathered wings and an ivory drape floating in a large black space",
       tracks: [
@@ -118,11 +125,13 @@ window.ADVENT_CONFIG = {
       ]
     },
     "2026-12-08": {
+      tags: ["Hardgroove", "Trance", "Euphoric"],
       url: "https://on.soundcloud.com/QZLgzxPu6DEHH9IGwA", title: "Transmission 08 — TheJCiana",
       image: "./images/day-08-mary-belt-massager.png", imageAlt: "A ceramic Virgin Mary in ivory and blue robes using a vintage vibrating belt massager with wooden rollers on reflective black",
       tracks: []
     },
     "2026-12-09": {
+      tags: ["Hardgroove", "Hypnotic Techno", "Groovy", "Sexy"],
       url: "https://on.soundcloud.com/5TxKhJFQ9wsfoW7UYj", title: "Transmission 09",
       image: "./images/day-09-rotary-phone.png", imageAlt: "An ivory vintage rotary-dial telephone with a coiled cord on reflective black",
       tracks: [
@@ -139,6 +148,7 @@ window.ADVENT_CONFIG = {
       ]
     },
     "2026-12-10": {
+      tags: ["Psytech", "Dreamy", "Dark"],
       url: "https://on.soundcloud.com/H89BAi87MGOCTfGNRl", title: "Transmission 10",
       image: "./images/day-10-moon-earthshine-v3.png", imageAlt: "A small realistic crescent Moon floating above a distant faint reflection, with earthshine revealing its darker Earth-facing surface",
       tracks: [
@@ -153,6 +163,7 @@ window.ADVENT_CONFIG = {
       ]
     },
     "2026-12-11": {
+      tags: ["House", "Groovy", "Sexy"],
       url: "https://on.soundcloud.com/XunpiAqOcWkexMZSBx", title: "Transmission 11",
       image: "./images/day-11-cracked-bottle-clay-garden-v2.png", imageAlt: "A cracked glass bottle filled with tiny hand-sculpted green modelling-clay plants, ferns and moss on reflective black",
       tracks: [
@@ -169,6 +180,7 @@ window.ADVENT_CONFIG = {
       ]
     },
     "2026-12-12": {
+      tags: ["Electronica", "Raw Techno", "Weird"],
       url: "https://on.soundcloud.com/2zmZmBcW6UvcOhU1fg", title: "Transmission 12",
       image: "./images/day-12-floating-cloud.png", imageAlt: "A realistic white cumulus cloud floating at the centre of a pure black background",
       tracks: [
@@ -185,6 +197,7 @@ window.ADVENT_CONFIG = {
       ]
     },
     "2026-12-13": {
+      tags: ["Hardgroove", "Hypnotic Techno", "Groovy"],
       url: "https://on.soundcloud.com/lSdRBFaHFMAKtWxB9A", title: "Transmission 13",
       image: "./images/day-13-lavender-eye-floating.png", imageAlt: "A lavender eye with a hazel iris floating above its soft reflection on black",
       tracks: [
@@ -201,6 +214,7 @@ window.ADVENT_CONFIG = {
       ]
     },
     "2026-12-14": {
+      tags: ["Bass / Breaks", "Raw Techno", "Weird"],
       url: "https://on.soundcloud.com/695bp8DxqARXM1f0LB", title: "Transmission 14",
       image: "./images/day-14-ear-hoop-v3.png", imageAlt: "An ear with a thick silver hoop and one tiny bead of blood inside the ear canal on glossy black",
       tracks: [
@@ -216,6 +230,7 @@ window.ADVENT_CONFIG = {
       ]
     },
     "2026-12-15": {
+      tags: ["Hypnotic Techno", "Weird", "Dark"],
       url: "https://on.soundcloud.com/HhK5ixx3DNXqx2AVdk", title: "Transmission 15",
       image: "./images/day-15-stink-bug.png", imageAlt: "A crushed green stink bug with a cracked shell on glossy black",
       tracks: [
@@ -231,6 +246,7 @@ window.ADVENT_CONFIG = {
       ]
     },
     "2026-12-16": {
+      tags: ["Raw Techno", "Trance", "Euphoric", "Driving"],
       url: "https://on.soundcloud.com/c6Evq4XfUrA2va1A2I", title: "Transmission 16",
       image: "./images/day-16-pink-marble-motorcycle.png", imageAlt: "A vintage motorcycle carved from polished pink marble on reflective black",
       tracks: [
@@ -247,6 +263,7 @@ window.ADVENT_CONFIG = {
       ]
     },
     "2026-12-17": {
+      tags: ["House", "Groovy", "Sexy"],
       url: "https://on.soundcloud.com/9jJmEZkMqbdzN1gt3E", title: "Transmission 17",
       image: "./images/day-17-black-satin-v2.png", imageAlt: "Soft folds of black satin fill the entire frame",
       tracks: [
@@ -263,6 +280,7 @@ window.ADVENT_CONFIG = {
       ]
     },
     "2026-12-18": {
+      tags: ["Hardgroove", "Hypnotic Techno", "Groovy"],
       url: "https://on.soundcloud.com/5tPPO24OXjHD07kb7c", title: "Transmission 18",
       image: "./images/day-18-steak-slides-v2.png", imageAlt: "A thin miniature raw steak holding two clear microscope slides slightly apart against black",
       tracks: [
@@ -280,6 +298,7 @@ window.ADVENT_CONFIG = {
       ]
     },
     "2026-12-19": {
+      tags: ["Hypnotic Techno", "Dark"],
       url: "https://on.soundcloud.com/uroHQLapbTCa5SBuIS", title: "Transmission 19",
       illustrationInstagram: "giuma.visualdesign",
       image: "./images/day-19-curved-print.png", imageAlt: "A wind-curled red print of a DJ among planets and stars",
@@ -299,6 +318,7 @@ window.ADVENT_CONFIG = {
       ]
     },
     "2026-12-20": {
+      tags: ["Hypnotic Techno", "Dark"],
       url: "https://on.soundcloud.com/gKmhBin8EADiS63gmm", title: "Transmission 20",
       image: "./images/day-20-box-lamp-v2.png", imageAlt: "A glowing Edison bulb in a black-lined orange and yellow box with neon edges and a red lid reflected on glossy black",
       tracks: [
@@ -318,6 +338,7 @@ window.ADVENT_CONFIG = {
       ]
     },
     "2026-12-21": {
+      tags: ["Hardgroove", "Raw Techno", "Groovy", "Driving"],
       url: "https://on.soundcloud.com/Y2RpvHNK2GdEt3rDo4", title: "Transmission 21",
       image: "./images/day-21-floating-walnut.png", imageAlt: "A golden walnut-coloured brain nestled in half a walnut shell, floating above its reflection on black glass",
       tracks: [
@@ -342,6 +363,6 @@ window.ADVENT_CONFIG = {
 // Open calendars poll this file. Keep their artwork rules in sync with new images.
 (() => {
   const style = window.document?.querySelector('link[rel="stylesheet"][href^="./advent.css"]');
-  const href = "./advent.css?v=20261221-7";
+  const href = "./advent.css?v=20261221-11";
   if (style && style.getAttribute("href") !== href) style.setAttribute("href", href);
 })();

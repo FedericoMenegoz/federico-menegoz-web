@@ -10,11 +10,12 @@
     <meta property="og:type" content="website">
     <title>Techno Advent — Sweaty Effe</title>
     <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="./advent.css?v=20261221-7">
-    <script src="./sets.js?v=20261221-7" defer></script>
-    <script src="./calendar.js?v=20261221-5" defer></script>
+    <link rel="stylesheet" href="./advent.css?v=20261221-11">
+    <script src="./sets.js?v=20261221-11" defer></script>
+    <script src="./calendar.js?v=20261221-11" defer></script>
     <script src="./tracklist.js?v=20261221-10" defer></script>
-    <script src="./advent.js?v=20261221-5" defer></script>
+    <script src="./filters.js?v=20261221-11" defer></script>
+    <script src="./advent.js?v=20261221-11" defer></script>
     <script src="./snow.js" defer></script>
     <script src="./header-scene.js" defer></script>
   </head>
@@ -80,8 +81,14 @@
         <section id="calendar" class="calendar-section" aria-labelledby="calendar-title">
           <div class="calendar-heading">
             <h2 id="calendar-title">Sets</h2>
+            <div class="filter-tabs" hidden>
+              <button type="button" aria-controls="genres" aria-expanded="false">Genres</button>
+              <button type="button" aria-controls="vibes" aria-expanded="false">Vibes</button>
+            </div>
             <p id="release-count" role="status"></p>
           </div>
+          <div id="genres" class="filter-group" role="group" aria-label="Genres"></div>
+          <div id="vibes" class="filter-group" role="group" aria-label="Vibes"></div>
           <div id="calendar-scroll" class="calendar-scroll" tabindex="0" role="region" aria-label="Scrollable advent calendar">
             <ol id="calendar-grid" class="calendar-grid" aria-label="Daily techno sets, December 1 to December 24"></ol>
             <p id="calendar-error" class="calendar-note" role="alert" hidden></p>
