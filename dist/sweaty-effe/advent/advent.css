@@ -241,7 +241,7 @@ h1 { margin: 0; font-size: clamp(24px, 4vw, 32px); line-height: 1.3; font-weight
   transform: translate(-48.6%, -45%);
 }
 .door > .door-artwork-frame > .door-artwork[src$="day-20-box-lamp-v2.png"] {
-  width: min(72cqw, calc((100cqh - 84px) * .94));
+  width: min(70cqw, calc((100cqh - 68px) * 1.03));
   transform: translate(-48.6%, -45%);
 }
 .door-artwork[src$="day-21-floating-walnut.png"] {
@@ -249,7 +249,7 @@ h1 { margin: 0; font-size: clamp(24px, 4vw, 32px); line-height: 1.3; font-weight
   transform: translate(-49.4%, -38%);
 }
 .door > .door-artwork-frame > .door-artwork[src$="day-21-floating-walnut.png"] {
-  width: min(68cqw, calc((100cqh - 84px) * .99));
+  width: min(68cqw, calc((100cqh - 68px) * 1.03));
   transform: translate(-49.4%, -38%);
 }
 .door-with-artwork .door-bottom { justify-content: flex-end; }

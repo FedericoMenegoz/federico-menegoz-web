@@ -337,3 +337,10 @@ window.ADVENT_CONFIG = {
     "2026-12-24": { url: "", title: "", image: "", imageAlt: "" }
   }
 };
+
+// Open calendars poll this file. Keep their artwork rules in sync with new images.
+(() => {
+  const style = window.document?.querySelector('link[rel="stylesheet"][href^="./advent.css"]');
+  const href = "./advent.css?v=20261221-3";
+  if (style && style.getAttribute("href") !== href) style.setAttribute("href", href);
+})();
