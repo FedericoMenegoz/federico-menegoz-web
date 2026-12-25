@@ -114,9 +114,10 @@
     Array.from(grid.children).forEach((item, index) => {
       const hit = !!names.length && hits.has(index);
       item.classList.toggle("filter-match", hit);
-      if (hit) illuminate(item, colors);
+      if (hit && (!item.dataset.ribbon || item.dataset.ribbon === "start")) illuminate(item, colors);
     });
-    count.textContent = names.length ? matches.length + (matches.length === 1 ? " set" : " sets") : total;
+    const sets = window.AdventCalendar.countSets(matches);
+    count.textContent = names.length ? sets + (sets === 1 ? " set" : " sets") : total;
   }
 
   motion.addEventListener("change", paint);

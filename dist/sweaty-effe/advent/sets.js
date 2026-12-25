@@ -2,6 +2,11 @@
 // Each day supports image and imageAlt fields; leave image empty until artwork is ready.
 // Optional tracks: [{ artist, title, bandcamp }], in playlist order.
 // Dates open at midnight in Europe/Rome. Future links stay locked in the UI.
+(() => {
+const finale = {
+  url: "https://on.soundcloud.com/5P1pHmOdLo8VFv6BSq", title: "Transmission 22–24",
+  tags: ["Dreamy", "Weird", "Psytech", "Raw Techno"]
+};
 window.ADVENT_CONFIG = {
   startDate: "2026-12-01",
   endDate: "2026-12-24",
@@ -354,15 +359,26 @@ window.ADVENT_CONFIG = {
         { artist: "Plug.in", title: "Chau Jacaranda", bandcamp: "https://fastadanzarecords.bandcamp.com/track/chau-jacaranda" }
       ]
     },
-    "2026-12-22": { url: "", title: "", image: "", imageAlt: "" },
-    "2026-12-23": { url: "", title: "", image: "", imageAlt: "" },
-    "2026-12-24": { url: "", title: "", image: "", imageAlt: "" }
+    "2026-12-22": {
+      ...finale, ribbon: "start",
+      image: "./images/day-22-cake.png", imageAlt: "A fresh red velvet Santa hat cake with a whipped cream brim"
+    },
+    "2026-12-23": {
+      ...finale, ribbon: "bow",
+      image: "./images/day-23-cake.png", imageAlt: "The Santa hat cake with patches of blue-green mould"
+    },
+    "2026-12-24": {
+      ...finale, ribbon: "end",
+      image: "./images/day-24-cake.png", imageAlt: "The Santa hat cake almost entirely covered in fuzzy mould"
+    }
   }
 };
+
+})();
 
 // Open calendars poll this file. Keep their artwork rules in sync with new images.
 (() => {
   const style = window.document?.querySelector('link[rel="stylesheet"][href^="./advent.css"]');
-  const href = "./advent.css?v=20261221-11";
+  const href = "./advent.css?v=20261225-3";
   if (style && style.getAttribute("href") !== href) style.setAttribute("href", href);
 })();

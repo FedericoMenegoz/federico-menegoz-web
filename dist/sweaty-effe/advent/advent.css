@@ -74,7 +74,7 @@ h1 { margin: 0; font-size: clamp(24px, 4vw, 32px); line-height: 1.3; font-weight
 .calendar-scroll:focus-visible { outline: 1px dashed var(--muted); outline-offset: -6px; }
 .calendar-heading { display: flex; flex-shrink: 0; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 12px; margin-bottom: 14px; }
 .calendar-heading h2, .calendar-heading p { margin: 0; color: var(--muted); font-size: 13px; font-weight: 400; }
-.calendar-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; margin: 0; padding: 1px; list-style: none; background: transparent; }
+.calendar-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); --door-gap: 8px; gap: var(--door-gap); margin: 0; padding: 1px; list-style: none; background: transparent; }
 .calendar-grid li { position: relative; min-width: 0; container-type: inline-size; }
 .door-credit { position: absolute; top: 7px; right: 6px; display: grid; place-items: center; width: 32px; height: 32px; color: var(--accent); font-size: 19px; line-height: 1; text-decoration: none; border-radius: 50%; }
 .door-credit:hover, .door-credit:focus-visible { background: #222; }
@@ -381,7 +381,7 @@ a.tracklist-row:hover .tracklist-buy, a.tracklist-row:focus-visible .tracklist-b
   .intro h1 { margin-bottom: 14px; }
   .daily-links { margin-top: 20px; }
   .copy-status:not(:empty) { margin-top: 8px; }
-  .calendar-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; }
+  .calendar-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); --door-gap: 4px; }
   .door { min-height: 110px; padding: 14px; }
   .door-bottom { font-size: 12px; }
 }
@@ -507,10 +507,56 @@ a.tracklist-row:hover .tracklist-buy, a.tracklist-row:focus-visible .tracklist-b
 .calendar-grid.filtering .door:not(:hover, :focus-visible) { opacity: .48; }
 .calendar-grid.filtering .filter-match .door { opacity: 1; }
 .calendar-grid.filtering .door[data-today="true"] > .door-artwork-frame { border-top-color: transparent; }
+.calendar-grid:has([data-ribbon] > a:is(:hover, :focus-visible, :active, [data-selected])) [data-ribbon] > a {
+  opacity: 1;
+  color: var(--accent);
+}
+@container (min-width: 128px) {
+  [data-ribbon] > a .door-bottom > span:first-child::before { content: "play "; }
+}
+
 .filter-glow {
   position: absolute; inset: 0; border-radius: 10px; pointer-events: none;
   box-shadow: inset 0 0 0 1.5px currentColor, inset 0 0 23px -8px currentColor, 0 0 12px -6px currentColor;
 }
+/* A single filter outline spans the three cards and both gaps. */
+[data-ribbon="start"] > .filter-glow {
+  width: calc(300% + 2 * var(--door-gap));
+  z-index: 2;
+}
 @media (prefers-reduced-motion: reduce) {
   .filter-group, .filter-group button, .filter-group button:disabled { transition: none; }
+}
+
+.door > .door-artwork-frame > .door-artwork[src$="day-22-cake.png"],
+.door > .door-artwork-frame > .door-artwork[src$="day-23-cake.png"],
+.door > .door-artwork-frame > .door-artwork[src$="day-24-cake.png"] {
+  width: min(60cqw, calc((100cqh - 68px) * 1.08));
+  transform: translate(-50%, -49%);
+}
+
+/* Both grids keep the final three doors in one row. Bridge only their gaps. */
+[data-ribbon]::before, [data-ribbon="bow"]::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  z-index: 3;
+}
+[data-ribbon]::before {
+  top: 4px;
+  left: 0;
+  right: calc(-1 * var(--door-gap));
+  height: 7px;
+  background: linear-gradient(#860013, #ff4855 18%, #d50625 46%, #97001b 82%, #fd3444);
+  box-shadow: 0 2px 3px #0009;
+}
+[data-ribbon="start"]::before { left: 2px; border-radius: 6px 0 0 2px; }
+[data-ribbon="end"]::before { right: 2px; border-radius: 0 6px 2px 0; }
+[data-ribbon="bow"]::after {
+  top: 7px;
+  left: clamp(50%, 84px, 76%);
+  width: clamp(32px, 30%, 64px);
+  aspect-ratio: 2;
+  transform: translate(-50%, -46%);
+  background: url("./images/bow.svg") center / contain no-repeat;
 }

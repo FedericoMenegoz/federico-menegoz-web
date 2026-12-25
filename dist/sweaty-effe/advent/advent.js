@@ -11,7 +11,7 @@
 
   function render() {
     try {
-      const { getState } = window.AdventCalendar;
+      const { getState, countSets } = window.AdventCalendar;
       const { today, days, released, latest } = getState(config);
       const revision = JSON.stringify(config);
       if (today === renderedDate && revision === renderedConfig) return;
@@ -26,14 +26,15 @@
         play.setAttribute("aria-disabled", "true");
         play.textContent = "No sets yet";
       }
-      document.getElementById("release-count").textContent = `${released.length} / ${days.length} available`;
+      document.getElementById("release-count").textContent = `${countSets(released)} / ${countSets(days)} sets available`;
       const fragment = document.createDocumentFragment();
       visibleDays = new Map(days.filter(day => day.date <= today && day.url).map(day => [day.date, day]));
       days.forEach(day => {
         const available = day.date <= today && day.url;
-        const hasTracklist = available && window.AdventTracklist?.supported;
+        const hasTracklist = available && day.tracks.length > 0 && window.AdventTracklist?.supported;
         const locked = day.date > today;
         const item = document.createElement("li");
+        if (day.ribbon) item.dataset.ribbon = day.ribbon;
         const door = document.createElement(available ? "a" : "div");
         door.className = "door";
         door.dataset.state = available ? "released" : locked ? "locked" : "pending";
@@ -45,7 +46,7 @@
           door.setAttribute("aria-controls", "tracklist-dialog");
         }
         const status = hasTracklist ? "tracklist" : available ? "play" : locked ? "—" : "soon";
-        door.setAttribute("aria-label", `${day.label}${day.date === today ? ", today" : ""}: ${hasTracklist ? "open tracklist" : available ? "play set on SoundCloud" : locked ? "locked" : "awaiting upload"}`);
+        door.setAttribute("aria-label", `${day.label}${day.ribbon ? ", " + day.title : ""}${day.date === today ? ", today" : ""}: ${hasTracklist ? "open tracklist" : available ? "play set on SoundCloud" : locked ? "locked" : "awaiting upload"}`);
         const top = document.createElement("div");
         top.className = "door-top";
         const date = document.createElement("time");
@@ -55,7 +56,7 @@
         const bottom = document.createElement("div");
         bottom.className = "door-bottom";
         const label = document.createElement("span");
-        label.textContent = status;
+        label.textContent = available && day.ribbon ? "22–24" : status;
         const symbol = document.createElement("span");
         symbol.className = "door-symbol";
         symbol.setAttribute("aria-hidden", "true");

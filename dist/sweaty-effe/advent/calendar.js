@@ -38,7 +38,7 @@
       const set = config.sets[key];
       const illustrator = set?.illustrationInstagram || "";
       result.push({
-        date: key, number: result.length + 1,
+        ribbon: set?.ribbon, date: key, number: result.length + 1,
         label: date.toLocaleDateString("en-GB", { day: "2-digit", month: "short", timeZone: "UTC" }),
         illustration: /^[a-z0-9._]{1,30}$/i.test(illustrator)
           ? { handle: `@${illustrator}`, url: `https://www.instagram.com/${illustrator}/` } : null,
@@ -61,5 +61,9 @@
     return { today, days, released, latest: released.at(-1) || null };
   }
 
-  window.AdventCalendar = { soundcloudURL, bandcampURL, dateInZone, getDays, getState };
+  function countSets(days) {
+    return new Set(days.map(day => day.ribbon ? day.title : day.date)).size;
+  }
+
+  window.AdventCalendar = { countSets, soundcloudURL, bandcampURL, dateInZone, getDays, getState };
 })();
